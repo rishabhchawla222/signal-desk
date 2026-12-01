@@ -2,15 +2,15 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25983.2,
+   "price": 25966.6,
    "prev_close": 25971.55,
-   "change_pct": 0.04,
-   "bar_time": "2026-12-01T09:20:00",
+   "change_pct": -0.02,
+   "bar_time": "2026-12-01T09:25:00",
    "indicators": {
-    "rsi": 68.8,
-    "adx": 25.9,
-    "ema_fast": 25966.65,
-    "ema_slow": 25952.74,
+    "rsi": 58.9,
+    "adx": 28.1,
+    "ema_fast": 25966.64,
+    "ema_slow": 25954.0,
     "supertrend": 25928.11,
     "supertrend_dir": 1,
     "orh": null,
@@ -49,10 +49,10 @@
      },
      {
       "name": "Not overextended",
-      "ok": false
+      "ok": true
      }
     ],
-    "score": 5,
+    "score": 6,
     "total": 8
    },
    "put": {
@@ -192,7 +192,7 @@
   }
  },
  "errors": [],
- "updated_at": "2026-12-01T09:20:21",
+ "updated_at": "2026-12-01T09:25:25",
  "market": "OPEN",
  "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
