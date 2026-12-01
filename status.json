@@ -5,13 +5,13 @@
    "price": 25989.7,
    "prev_close": 25971.55,
    "change_pct": 0.07,
-   "bar_time": "2026-12-01T15:15:00",
+   "bar_time": "2026-12-01T15:20:00",
    "indicators": {
     "rsi": 66.6,
-    "adx": 19.4,
-    "ema_fast": 25957.42,
-    "ema_slow": 25938.46,
-    "supertrend": 25902.09,
+    "adx": 20.8,
+    "ema_fast": 25963.87,
+    "ema_slow": 25943.12,
+    "supertrend": 25918.77,
     "supertrend_dir": 1,
     "orh": 26044.2,
     "orl": 25934.05,
@@ -37,7 +37,7 @@
      },
      {
       "name": "ADX \u2265 20 (trending)",
-      "ok": false
+      "ok": true
      },
      {
       "name": "15-min trend up",
@@ -45,7 +45,7 @@
      },
      {
       "name": "Strong bullish candle",
-      "ok": true
+      "ok": false
      },
      {
       "name": "Not overextended",
@@ -75,7 +75,7 @@
      },
      {
       "name": "ADX \u2265 20 (trending)",
-      "ok": false
+      "ok": true
      },
      {
       "name": "15-min trend down",
@@ -90,23 +90,23 @@
       "ok": false
      }
     ],
-    "score": 0,
+    "score": 1,
     "total": 8
    },
    "open_trade": null
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 84581.1,
+   "price": 84615.93,
    "prev_close": 85021.02,
-   "change_pct": -0.52,
-   "bar_time": "2026-12-01T15:05:24",
+   "change_pct": -0.48,
+   "bar_time": "2026-12-01T15:10:23",
    "indicators": {
-    "rsi": 58.6,
-    "adx": 16.9,
-    "ema_fast": 84551.25,
-    "ema_slow": 84500.36,
-    "supertrend": 84395.44,
+    "rsi": 60.0,
+    "adx": 18.6,
+    "ema_fast": 84573.54,
+    "ema_slow": 84515.7,
+    "supertrend": 84401.24,
     "supertrend_dir": 1,
     "orh": 84892.41,
     "orl": 84529.19,
@@ -144,10 +144,10 @@
      },
      {
       "name": "Not overextended",
-      "ok": true
+      "ok": false
      }
     ],
-    "score": 5,
+    "score": 4,
     "total": 8
    },
    "put": {
@@ -192,7 +192,7 @@
   }
  },
  "errors": [],
- "updated_at": "2026-12-01T15:15:25",
+ "updated_at": "2026-12-01T15:20:25",
  "market": "CLOSED",
  "note": "Session over \u2013 see you tomorrow",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
