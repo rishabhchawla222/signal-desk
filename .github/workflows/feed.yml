@@ -21,6 +21,7 @@ on:
 
 permissions:
   contents: write
+  actions: write      # lets a run start its own replacement (handover)
 
 concurrency:
   group: feed
@@ -64,5 +65,6 @@ jobs:
 
       - name: Run market feed
         env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PYTHONUNBUFFERED: "1"
         run: python feed.py --out market-branch

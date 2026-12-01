@@ -17,6 +17,7 @@ on:
 
 permissions:
   contents: write
+  actions: write      # lets a run start its own replacement (handover)
 
 concurrency:
   group: signals
@@ -60,6 +61,7 @@ jobs:
 
       - name: Run signal engine
         env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASS: ${{ secrets.SMTP_PASS }}
           EMAIL_TO: ${{ secrets.EMAIL_TO }}

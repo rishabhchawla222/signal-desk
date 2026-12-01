@@ -28,6 +28,7 @@ from urllib.parse import quote
 import requests
 
 from data import HEADERS, now_ist
+from handover import dispatch_next
 from options import fit_smile, model_quote, no_arbitrage, sensex_expiries, smile_points
 
 ROOT = Path(__file__).parent
@@ -500,16 +501,24 @@ def main():
     a = ap.parse_args()
     feed = Feed(Path(a.out), use_git=not a.no_git)
     start = now_ist()
-    stop = min(start.replace(hour=END[0], minute=END[1], second=0, microsecond=0), start + MAX_RUNTIME)
-    log("feed started; stops at", stop.strftime("%H:%M"))
+    stop = start.replace(hour=END[0], minute=END[1], second=0, microsecond=0)
+    deadline = start + MAX_RUNTIME            # GitHub's job time limit: hand over before it
+    log("feed started; session ends", stop.strftime("%H:%M"), "· hands over at", deadline.strftime("%H:%M"), "if still needed")
+    if start >= stop and start.weekday() < 5:
+        log("session already over – nothing to do")
+        return
     if start.weekday() >= 5:
         feed.tick()
         return
     worker = None
     while True:
         now = now_ist()
+        if now >= deadline and not a.once:
+            dispatch_next("feed.yml")
+            break
         if now.time() < datetime.strptime("09:00", "%H:%M").time() and not a.once:
-            _time.sleep(min(600, (now.replace(hour=9, minute=0, second=5) - now).total_seconds()))
+            _time.sleep(max(5, min(600, (now.replace(hour=9, minute=0, second=5) - now).total_seconds(),
+                                   (deadline - now).total_seconds())))
             continue
         try:
             q = feed.tick()

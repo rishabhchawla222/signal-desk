@@ -18,6 +18,7 @@ from pathlib import Path
 from data import BAR, fetch_candles, now_ist
 from notify import event_email, send_email, summary_email
 from autotrade import AutoTrader
+from handover import dispatch_next
 from options import current_premium, entry_quote
 from strategy import IndexEngine, prepare, snapshot
 
@@ -262,9 +263,9 @@ def main():
     run = Runner(data_dir, use_git=not a.no_git)
 
     start = now_ist()
-    end = min(start.replace(hour=SESSION_END[0], minute=SESSION_END[1], second=0, microsecond=0),
-              start + MAX_RUNTIME)
-    print(f"Runner started {start:%H:%M:%S} IST, will stop at {end:%H:%M} IST")
+    end = start.replace(hour=SESSION_END[0], minute=SESSION_END[1], second=0, microsecond=0)
+    deadline = start + MAX_RUNTIME            # GitHub's job time limit: hand over before it
+    print(f"Runner started {start:%H:%M:%S} IST; session ends {end:%H:%M}; hands over at {deadline:%H:%M} if still needed")
 
     if start.weekday() >= 5:
         run.save("CLOSED", "Weekend – market closed")
@@ -275,12 +276,17 @@ def main():
 
     while True:
         now = now_ist()
+        if now >= deadline and not a.once:
+            run.save("OPEN" if now.time() >= datetime.strptime("09:15", "%H:%M").time() else "PRE_OPEN",
+                     "Handing over to a fresh run")
+            dispatch_next("signals.yml")
+            break
         open_t = now.replace(hour=9, minute=15, second=0, microsecond=0)
         if now < open_t + BAR:
             run.save("PRE_OPEN", "Waiting for the first 5-minute candle (9:20 IST)")
             if a.once:
                 return
-            run.wait(min(1800, max(5, (open_t + BAR - now).total_seconds() + 20)))
+            run.wait(max(5, min(1800, (open_t + BAR - now).total_seconds() + 20, (deadline - now).total_seconds())))
             continue
 
         market = run.cycle()
@@ -299,6 +305,10 @@ def main():
         nxt = now.replace(second=0, microsecond=0) + timedelta(minutes=5 - now.minute % 5, seconds=25)
         wait = (nxt - now_ist()).total_seconds()
         if now_ist() + timedelta(seconds=max(wait, 0)) > end:
+            break
+        if now_ist() + timedelta(seconds=max(wait, 0)) > deadline:
+            run.save(market, "Handing over to a fresh run")
+            dispatch_next("signals.yml")
             break
         run.wait(max(wait, 5))
     print("Runner finished")
