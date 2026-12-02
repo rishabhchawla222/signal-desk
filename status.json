@@ -2,20 +2,20 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25575.5,
+   "price": 25561.5,
    "prev_close": 25893.25,
-   "change_pct": -1.23,
-   "bar_time": "2026-12-02T11:55:00",
+   "change_pct": -1.28,
+   "bar_time": "2026-12-02T12:00:00",
    "indicators": {
-    "rsi": 32.0,
+    "rsi": 29.4,
     "adx": 46.4,
-    "ema_fast": 25593.73,
-    "ema_slow": 25616.54,
-    "supertrend": 25648.68,
+    "ema_fast": 25587.29,
+    "ema_slow": 25611.54,
+    "supertrend": 25635.58,
     "supertrend_dir": -1,
     "orh": 25808.95,
     "orl": 25654.6,
-    "ema15": 25726.62
+    "ema15": 25710.89
    },
    "call": {
     "checks": [
@@ -83,14 +83,14 @@
      },
      {
       "name": "Strong bearish candle",
-      "ok": false
+      "ok": true
      },
      {
       "name": "Not overextended",
       "ok": false
      }
     ],
-    "score": 6,
+    "score": 7,
     "total": 8
    },
    "open_trade": {
@@ -102,10 +102,10 @@
     "entry_time": "2026-12-02T11:40:00",
     "entry": 25599.85,
     "risk": 36.08,
-    "sl": 25635.93,
+    "sl": 25599.85,
     "initial_sl": 25635.93,
     "target": 25545.73,
-    "breakeven": false,
+    "breakeven": true,
     "status": "OPEN",
     "valid_until": "2026-12-02T11:50:00",
     "chase_limit": 25589.02,
@@ -140,26 +140,28 @@
      "iv": 15.8,
      "delta": -0.47,
      "time": "2026-12-02T11:40:25",
-     "spot_now": 25599.9
+     "spot_now": 25599.9,
+     "now": 216.7,
+     "now_estimated": false
     }
    }
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 83428.31,
+   "price": 83452.41,
    "prev_close": 84483.08,
-   "change_pct": -1.25,
-   "bar_time": "2026-12-02T11:45:22",
+   "change_pct": -1.22,
+   "bar_time": "2026-12-02T11:50:25",
    "indicators": {
-    "rsi": 39.7,
-    "adx": 47.3,
-    "ema_fast": 83433.83,
-    "ema_slow": 83498.61,
+    "rsi": 41.8,
+    "adx": 45.2,
+    "ema_fast": 83441.78,
+    "ema_slow": 83496.6,
     "supertrend": 83627.18,
     "supertrend_dir": -1,
     "orh": 84104.94,
     "orl": 83578.2,
-    "ema15": 83835.88
+    "ema15": 83838.4
    },
    "call": {
     "checks": [
@@ -241,7 +243,7 @@
   }
  },
  "errors": [],
- "updated_at": "2026-12-02T11:55:25",
+ "updated_at": "2026-12-02T12:00:27",
  "market": "OPEN",
  "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
