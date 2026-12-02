@@ -2,17 +2,66 @@
  "engines": {
   "NIFTY": {
    "date": "2026-12-02",
-   "trades_today": 0,
+   "trades_today": 1,
    "last_loss_end": null,
-   "open": null,
-   "last_bar": "2026-12-02T11:30:00"
+   "open": {
+    "id": "NIFTY-20261202-1140-PUT",
+    "index": "NIFTY",
+    "side": "PUT",
+    "option": "NIFTY 25600 PE",
+    "strike": 25600,
+    "entry_time": "2026-12-02T11:40:00",
+    "entry": 25599.85,
+    "risk": 36.08,
+    "sl": 25635.93,
+    "initial_sl": 25635.93,
+    "target": 25545.73,
+    "breakeven": false,
+    "status": "OPEN",
+    "valid_until": "2026-12-02T11:50:00",
+    "chase_limit": 25589.02,
+    "reasons": [
+     "Breakdown below opening range",
+     "EMA 9 below EMA 21",
+     "Supertrend bearish",
+     "RSI 25\u201345",
+     "ADX \u2265 20 (trending)",
+     "15-min trend down",
+     "Strong bearish candle",
+     "Not overextended"
+    ],
+    "indicators": {
+     "rsi": 35.7,
+     "adx": 48.5,
+     "ema_fast": 25603.5,
+     "ema_slow": 25627.08,
+     "supertrend": 25648.79
+    },
+    "premium": {
+     "source": "NSE live",
+     "estimated": false,
+     "expiry": "2026-12-08",
+     "price": 195.4,
+     "ltp": 195.25,
+     "bid": 195.15,
+     "ask": 195.65,
+     "buy_upto": 201.5,
+     "sl": 178.8,
+     "target": 222.25,
+     "iv": 15.8,
+     "delta": -0.47,
+     "time": "2026-12-02T11:40:25",
+     "spot_now": 25599.9
+    }
+   },
+   "last_bar": "2026-12-02T11:35:00"
   },
   "SENSEX": {
    "date": "2026-12-02",
    "trades_today": 0,
    "last_loss_end": null,
    "open": null,
-   "last_bar": "2026-12-02T11:20:23"
+   "last_bar": "2026-12-02T11:25:25"
   }
  },
  "summary_sent": "2026-11-03"
