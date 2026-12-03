@@ -2,15 +2,15 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25639.85,
+   "price": 25639.55,
    "prev_close": 25670.0,
    "change_pct": -0.12,
-   "bar_time": "2026-12-03T11:15:00",
+   "bar_time": "2026-12-03T11:20:00",
    "indicators": {
     "rsi": 54.4,
-    "adx": 14.7,
-    "ema_fast": 25612.38,
-    "ema_slow": 25617.62,
+    "adx": 14.3,
+    "ema_fast": 25617.81,
+    "ema_slow": 25619.61,
     "supertrend": 25668.51,
     "supertrend_dir": -1,
     "orh": 25819.85,
@@ -45,14 +45,14 @@
      },
      {
       "name": "Strong bullish candle",
-      "ok": true
+      "ok": false
      },
      {
       "name": "Not overextended",
       "ok": true
      }
     ],
-    "score": 3,
+    "score": 2,
     "total": 8
    },
    "put": {
@@ -97,15 +97,15 @@
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 83391.86,
+   "price": 83495.85,
    "prev_close": 83630.69,
-   "change_pct": -0.29,
-   "bar_time": "2026-12-03T11:05:23",
+   "change_pct": -0.16,
+   "bar_time": "2026-12-03T11:10:24",
    "indicators": {
-    "rsi": 44.6,
-    "adx": 58.1,
-    "ema_fast": 83392.98,
-    "ema_slow": 83465.3,
+    "rsi": 50.3,
+    "adx": 55.2,
+    "ema_fast": 83429.75,
+    "ema_slow": 83476.44,
     "supertrend": 83709.93,
     "supertrend_dir": -1,
     "orh": 84174.08,
@@ -144,10 +144,10 @@
      },
      {
       "name": "Not overextended",
-      "ok": false
+      "ok": true
      }
     ],
-    "score": 1,
+    "score": 2,
     "total": 8
    },
    "put": {
@@ -166,7 +166,7 @@
      },
      {
       "name": "RSI 25\u201345",
-      "ok": true
+      "ok": false
      },
      {
       "name": "ADX \u2265 20 (trending)",
@@ -182,17 +182,17 @@
      },
      {
       "name": "Not overextended",
-      "ok": true
+      "ok": false
      }
     ],
-    "score": 7,
+    "score": 5,
     "total": 8
    },
    "open_trade": null
   }
  },
  "errors": [],
- "updated_at": "2026-12-03T11:15:25",
+ "updated_at": "2026-12-03T11:20:25",
  "market": "OPEN",
  "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
