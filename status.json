@@ -192,8 +192,8 @@
   }
  },
  "errors": [],
- "updated_at": "2026-12-03T11:35:25",
+ "updated_at": "2026-12-03T11:35:27",
  "market": "OPEN",
- "note": "",
+ "note": "Handing over to a fresh run",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
 }
