@@ -2,15 +2,15 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25709.25,
+   "price": 25711.65,
    "prev_close": 25613.65,
-   "change_pct": 0.37,
-   "bar_time": "2026-12-04T11:50:00",
+   "change_pct": 0.38,
+   "bar_time": "2026-12-04T11:55:00",
    "indicators": {
-    "rsi": 48.3,
-    "adx": 14.0,
-    "ema_fast": 25749.15,
-    "ema_slow": 25731.31,
+    "rsi": 48.7,
+    "adx": 14.2,
+    "ema_fast": 25741.65,
+    "ema_slow": 25729.52,
     "supertrend": 25677.56,
     "supertrend_dir": 1,
     "orh": 25683.85,
@@ -83,67 +83,34 @@
      },
      {
       "name": "Strong bearish candle",
-      "ok": true
+      "ok": false
      },
      {
       "name": "Not overextended",
       "ok": true
      }
     ],
-    "score": 2,
+    "score": 1,
     "total": 8
    },
-   "open_trade": {
-    "id": "NIFTY-20261204-1035-CALL",
-    "index": "NIFTY",
-    "side": "CALL",
-    "option": "NIFTY 25700 CE",
-    "strike": 25700,
-    "entry_time": "2026-12-04T10:35:00",
-    "entry": 25702.2,
-    "risk": 81.56,
-    "sl": 25702.2,
-    "initial_sl": 25620.64,
-    "target": 25824.54,
-    "breakeven": true,
-    "status": "OPEN",
-    "valid_until": "2026-12-04T10:45:00",
-    "chase_limit": 25726.67,
-    "reasons": [
-     "Breakout above opening range",
-     "EMA 9 above EMA 21",
-     "Supertrend bullish",
-     "RSI 55\u201375",
-     "ADX \u2265 20 (trending)",
-     "15-min trend up",
-     "Strong bullish candle",
-     "Not overextended"
-    ],
-    "indicators": {
-     "rsi": 58.7,
-     "adx": 23.6,
-     "ema_fast": 25666.8,
-     "ema_slow": 25640.14,
-     "supertrend": 25520.29
-    }
-   }
+   "open_trade": null
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 84124.37,
+   "price": 84018.19,
    "prev_close": 83367.37,
-   "change_pct": 0.91,
-   "bar_time": "2026-12-04T11:40:23",
+   "change_pct": 0.78,
+   "bar_time": "2026-12-04T11:45:24",
    "indicators": {
-    "rsi": 65.9,
-    "adx": 11.4,
-    "ema_fast": 84076.45,
-    "ema_slow": 83933.48,
-    "supertrend": 83785.52,
+    "rsi": 58.6,
+    "adx": 10.1,
+    "ema_fast": 84049.58,
+    "ema_slow": 83933.32,
+    "supertrend": 83745.5,
     "supertrend_dir": 1,
     "orh": 83654.93,
     "orl": 83292.35,
-    "ema15": 83663.34
+    "ema15": 83697.14
    },
    "call": {
     "checks": [
@@ -177,10 +144,10 @@
      },
      {
       "name": "Not overextended",
-      "ok": false
+      "ok": true
      }
     ],
-    "score": 5,
+    "score": 6,
     "total": 8
    },
    "put": {
@@ -225,7 +192,7 @@
   }
  },
  "errors": [],
- "updated_at": "2026-12-04T11:50:25",
+ "updated_at": "2026-12-04T11:55:25",
  "market": "OPEN",
  "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"

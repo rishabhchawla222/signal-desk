@@ -1602,7 +1602,7 @@
   "initial_sl": 25620.64,
   "target": 25824.54,
   "breakeven": true,
-  "status": "OPEN",
+  "status": "CLOSED",
   "valid_until": "2026-12-04T10:45:00",
   "chase_limit": 25726.67,
   "reasons": [
@@ -1625,6 +1625,12 @@
   "auto": {
    "status": "skipped",
    "reason": "No option price at signal time"
-  }
+  },
+  "exit_time": "2026-12-04T11:55:00",
+  "exit": 25702.2,
+  "outcome": "BREAKEVEN",
+  "note": "Index back at entry (stop had moved to cost)",
+  "points": 0.0,
+  "r_multiple": 0.0
  }
 ]

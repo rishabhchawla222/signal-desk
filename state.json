@@ -4,48 +4,15 @@
    "date": "2026-12-04",
    "trades_today": 1,
    "last_loss_end": null,
-   "open": {
-    "id": "NIFTY-20261204-1035-CALL",
-    "index": "NIFTY",
-    "side": "CALL",
-    "option": "NIFTY 25700 CE",
-    "strike": 25700,
-    "entry_time": "2026-12-04T10:35:00",
-    "entry": 25702.2,
-    "risk": 81.56,
-    "sl": 25702.2,
-    "initial_sl": 25620.64,
-    "target": 25824.54,
-    "breakeven": true,
-    "status": "OPEN",
-    "valid_until": "2026-12-04T10:45:00",
-    "chase_limit": 25726.67,
-    "reasons": [
-     "Breakout above opening range",
-     "EMA 9 above EMA 21",
-     "Supertrend bullish",
-     "RSI 55\u201375",
-     "ADX \u2265 20 (trending)",
-     "15-min trend up",
-     "Strong bullish candle",
-     "Not overextended"
-    ],
-    "indicators": {
-     "rsi": 58.7,
-     "adx": 23.6,
-     "ema_fast": 25666.8,
-     "ema_slow": 25640.14,
-     "supertrend": 25520.29
-    }
-   },
-   "last_bar": "2026-12-04T11:45:00"
+   "open": null,
+   "last_bar": "2026-12-04T11:50:00"
   },
   "SENSEX": {
    "date": "2026-12-04",
    "trades_today": 0,
    "last_loss_end": null,
    "open": null,
-   "last_bar": "2026-12-04T11:35:23"
+   "last_bar": "2026-12-04T11:40:24"
   }
  },
  "summary_sent": "2026-11-03"
