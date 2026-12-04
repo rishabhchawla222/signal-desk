@@ -38,14 +38,14 @@
      "supertrend": 25520.29
     }
    },
-   "last_bar": "2026-12-04T11:05:00"
+   "last_bar": "2026-12-04T11:10:00"
   },
   "SENSEX": {
    "date": "2026-12-04",
    "trades_today": 0,
    "last_loss_end": null,
    "open": null,
-   "last_bar": "2026-12-04T10:55:23"
+   "last_bar": "2026-12-04T11:00:24"
   }
  },
  "summary_sent": "2026-11-03"
