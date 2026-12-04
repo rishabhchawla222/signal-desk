@@ -1588,5 +1588,43 @@
   "note": "Target hit",
   "points": 54.12,
   "r_multiple": 1.5
+ },
+ {
+  "id": "NIFTY-20261204-1035-CALL",
+  "index": "NIFTY",
+  "side": "CALL",
+  "option": "NIFTY 25700 CE",
+  "strike": 25700,
+  "entry_time": "2026-12-04T10:35:00",
+  "entry": 25702.2,
+  "risk": 81.56,
+  "sl": 25620.64,
+  "initial_sl": 25620.64,
+  "target": 25824.54,
+  "breakeven": false,
+  "status": "OPEN",
+  "valid_until": "2026-12-04T10:45:00",
+  "chase_limit": 25726.67,
+  "reasons": [
+   "Breakout above opening range",
+   "EMA 9 above EMA 21",
+   "Supertrend bullish",
+   "RSI 55\u201375",
+   "ADX \u2265 20 (trending)",
+   "15-min trend up",
+   "Strong bullish candle",
+   "Not overextended"
+  ],
+  "indicators": {
+   "rsi": 58.7,
+   "adx": 23.6,
+   "ema_fast": 25666.8,
+   "ema_slow": 25640.14,
+   "supertrend": 25520.29
+  },
+  "auto": {
+   "status": "skipped",
+   "reason": "No option price at signal time"
+  }
  }
 ]
