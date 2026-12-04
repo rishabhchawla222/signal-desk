@@ -2,20 +2,20 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25712.15,
+   "price": 25725.65,
    "prev_close": 25613.65,
-   "change_pct": 0.38,
-   "bar_time": "2026-12-04T13:40:00",
+   "change_pct": 0.44,
+   "bar_time": "2026-12-04T13:45:00",
    "indicators": {
-    "rsi": 51.6,
-    "adx": 12.2,
-    "ema_fast": 25707.56,
-    "ema_slow": 25707.26,
+    "rsi": 54.9,
+    "adx": 12.1,
+    "ema_fast": 25711.18,
+    "ema_slow": 25708.93,
     "supertrend": 25771.98,
     "supertrend_dir": -1,
     "orh": 25683.85,
     "orl": 25567.45,
-    "ema15": 25688.61
+    "ema15": 25692.13
    },
    "call": {
     "checks": [
@@ -45,14 +45,14 @@
      },
      {
       "name": "Strong bullish candle",
-      "ok": true
+      "ok": false
      },
      {
       "name": "Not overextended",
       "ok": true
      }
     ],
-    "score": 5,
+    "score": 4,
     "total": 8
    },
    "put": {
@@ -97,20 +97,20 @@
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 83883.6,
+   "price": 83857.96,
    "prev_close": 83367.37,
-   "change_pct": 0.62,
-   "bar_time": "2026-12-04T13:30:25",
+   "change_pct": 0.59,
+   "bar_time": "2026-12-04T13:35:23",
    "indicators": {
-    "rsi": 51.8,
-    "adx": 10.4,
-    "ema_fast": 83869.79,
-    "ema_slow": 83867.41,
+    "rsi": 50.0,
+    "adx": 9.7,
+    "ema_fast": 83865.11,
+    "ema_slow": 83865.36,
     "supertrend": 83745.5,
     "supertrend_dir": 1,
     "orh": 83654.93,
     "orl": 83292.35,
-    "ema15": 83776.34
+    "ema15": 83774.96
    },
    "call": {
     "checks": [
@@ -120,7 +120,7 @@
      },
      {
       "name": "EMA 9 above EMA 21",
-      "ok": true
+      "ok": false
      },
      {
       "name": "Supertrend bullish",
@@ -144,10 +144,10 @@
      },
      {
       "name": "Not overextended",
-      "ok": true
+      "ok": false
      }
     ],
-    "score": 5,
+    "score": 3,
     "total": 8
    },
    "put": {
@@ -158,7 +158,7 @@
      },
      {
       "name": "EMA 9 below EMA 21",
-      "ok": false
+      "ok": true
      },
      {
       "name": "Supertrend bearish",
@@ -182,17 +182,17 @@
      },
      {
       "name": "Not overextended",
-      "ok": false
+      "ok": true
      }
     ],
-    "score": 0,
+    "score": 2,
     "total": 8
    },
    "open_trade": null
   }
  },
  "errors": [],
- "updated_at": "2026-12-04T13:40:25",
+ "updated_at": "2026-12-04T13:45:25",
  "market": "OPEN",
  "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
