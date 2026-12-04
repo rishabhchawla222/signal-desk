@@ -2,20 +2,20 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25751.65,
+   "price": 25731.6,
    "prev_close": 25613.65,
-   "change_pct": 0.54,
-   "bar_time": "2026-12-04T11:40:00",
+   "change_pct": 0.46,
+   "bar_time": "2026-12-04T11:45:00",
    "indicators": {
-    "rsi": 55.9,
-    "adx": 14.5,
-    "ema_fast": 25766.01,
-    "ema_slow": 25733.71,
+    "rsi": 52.2,
+    "adx": 13.9,
+    "ema_fast": 25759.13,
+    "ema_slow": 25733.52,
     "supertrend": 25677.56,
     "supertrend_dir": 1,
     "orh": 25683.85,
     "orl": 25567.45,
-    "ema15": 25668.98
+    "ema15": 25674.94
    },
    "call": {
     "checks": [
@@ -33,7 +33,7 @@
      },
      {
       "name": "RSI 55\u201375",
-      "ok": true
+      "ok": false
      },
      {
       "name": "ADX \u2265 20 (trending)",
@@ -49,10 +49,10 @@
      },
      {
       "name": "Not overextended",
-      "ok": true
+      "ok": false
      }
     ],
-    "score": 6,
+    "score": 4,
     "total": 8
    },
    "put": {
@@ -87,10 +87,10 @@
      },
      {
       "name": "Not overextended",
-      "ok": false
+      "ok": true
      }
     ],
-    "score": 1,
+    "score": 2,
     "total": 8
    },
    "open_trade": {
@@ -130,20 +130,20 @@
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 84089.2,
+   "price": 84094.39,
    "prev_close": 83367.37,
    "change_pct": 0.87,
-   "bar_time": "2026-12-04T11:30:23",
+   "bar_time": "2026-12-04T11:35:23",
    "indicators": {
-    "rsi": 64.3,
-    "adx": 11.4,
-    "ema_fast": 84047.92,
-    "ema_slow": 83892.69,
-    "supertrend": 83702.12,
+    "rsi": 64.6,
+    "adx": 11.1,
+    "ema_fast": 84058.44,
+    "ema_slow": 83911.65,
+    "supertrend": 83737.9,
     "supertrend_dir": 1,
     "orh": 83654.93,
     "orl": 83292.35,
-    "ema15": 83662.61
+    "ema15": 83663.34
    },
    "call": {
     "checks": [
@@ -225,7 +225,7 @@
   }
  },
  "errors": [],
- "updated_at": "2026-12-04T11:40:25",
+ "updated_at": "2026-12-04T11:45:25",
  "market": "OPEN",
  "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
