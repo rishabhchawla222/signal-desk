@@ -2,26 +2,26 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25690.5,
+   "price": 25680.9,
    "prev_close": 25613.65,
-   "change_pct": 0.3,
-   "bar_time": "2026-12-04T10:25:00",
+   "change_pct": 0.26,
+   "bar_time": "2026-12-04T10:30:00",
    "indicators": {
-    "rsi": 57.8,
-    "adx": 25.4,
-    "ema_fast": 25652.22,
-    "ema_slow": 25629.24,
+    "rsi": 56.5,
+    "adx": 24.5,
+    "ema_fast": 25657.96,
+    "ema_slow": 25633.93,
     "supertrend": 25520.29,
     "supertrend_dir": 1,
     "orh": 25683.85,
     "orl": 25567.45,
-    "ema15": 25609.62
+    "ema15": 25616.41
    },
    "call": {
     "checks": [
      {
       "name": "Breakout above opening range",
-      "ok": true
+      "ok": false
      },
      {
       "name": "EMA 9 above EMA 21",
@@ -52,7 +52,7 @@
       "ok": true
      }
     ],
-    "score": 7,
+    "score": 6,
     "total": 8
    },
    "put": {
@@ -83,34 +83,34 @@
      },
      {
       "name": "Strong bearish candle",
-      "ok": true
+      "ok": false
      },
      {
       "name": "Not overextended",
       "ok": false
      }
     ],
-    "score": 2,
+    "score": 1,
     "total": 8
    },
    "open_trade": null
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 83658.45,
+   "price": 83715.32,
    "prev_close": 83367.37,
-   "change_pct": 0.35,
-   "bar_time": "2026-12-04T10:15:24",
+   "change_pct": 0.42,
+   "bar_time": "2026-12-04T10:20:23",
    "indicators": {
-    "rsi": 58.3,
-    "adx": 17.8,
-    "ema_fast": 83496.04,
-    "ema_slow": 83441.54,
+    "rsi": 60.2,
+    "adx": 18.7,
+    "ema_fast": 83543.95,
+    "ema_slow": 83468.52,
     "supertrend": 84000.69,
     "supertrend_dir": -1,
     "orh": 83654.93,
     "orl": 83292.35,
-    "ema15": 83424.48
+    "ema15": 83426.89
    },
    "call": {
     "checks": [
@@ -192,7 +192,7 @@
   }
  },
  "errors": [],
- "updated_at": "2026-12-04T10:25:25",
+ "updated_at": "2026-12-04T10:30:25",
  "market": "OPEN",
  "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
