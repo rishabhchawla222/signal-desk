@@ -1,7 +1,7 @@
 {
  "indices": {},
  "errors": [],
- "updated_at": "2026-12-04T08:38:40",
+ "updated_at": "2026-12-04T09:08:41",
  "market": "PRE_OPEN",
  "note": "Waiting for the first 5-minute candle (9:20 IST)",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
