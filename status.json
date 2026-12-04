@@ -2,20 +2,20 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25632.55,
+   "price": 25625.6,
    "prev_close": 25613.65,
-   "change_pct": 0.07,
-   "bar_time": "2026-12-04T09:55:00",
+   "change_pct": 0.05,
+   "bar_time": "2026-12-04T10:00:00",
    "indicators": {
-    "rsi": 55.9,
-    "adx": 31.3,
-    "ema_fast": 25618.26,
-    "ema_slow": 25609.42,
+    "rsi": 54.2,
+    "adx": 32.4,
+    "ema_fast": 25619.73,
+    "ema_slow": 25610.89,
     "supertrend": 25562.87,
     "supertrend_dir": 1,
     "orh": 25683.85,
     "orl": 25567.45,
-    "ema15": 25601.1
+    "ema15": 25603.43
    },
    "call": {
     "checks": [
@@ -33,7 +33,7 @@
      },
      {
       "name": "RSI 55\u201375",
-      "ok": true
+      "ok": false
      },
      {
       "name": "ADX \u2265 20 (trending)",
@@ -41,18 +41,18 @@
      },
      {
       "name": "15-min trend up",
-      "ok": false
+      "ok": true
      },
      {
       "name": "Strong bullish candle",
-      "ok": true
+      "ok": false
      },
      {
       "name": "Not overextended",
       "ok": true
      }
     ],
-    "score": 6,
+    "score": 5,
     "total": 8
    },
    "put": {
@@ -83,34 +83,34 @@
      },
      {
       "name": "Strong bearish candle",
-      "ok": false
+      "ok": true
      },
      {
       "name": "Not overextended",
       "ok": false
      }
     ],
-    "score": 1,
+    "score": 2,
     "total": 8
    },
    "open_trade": null
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 83422.68,
+   "price": 83433.72,
    "prev_close": 83367.37,
-   "change_pct": 0.07,
-   "bar_time": "2026-12-04T09:45:24",
+   "change_pct": 0.08,
+   "bar_time": "2026-12-04T09:50:24",
    "indicators": {
-    "rsi": 52.8,
-    "adx": 18.0,
-    "ema_fast": 83424.98,
-    "ema_slow": 83393.36,
+    "rsi": 53.5,
+    "adx": 17.7,
+    "ema_fast": 83419.93,
+    "ema_slow": 83393.52,
     "supertrend": 83200.05,
     "supertrend_dir": 1,
     "orh": 83654.93,
     "orl": 83292.35,
-    "ema15": 83393.73
+    "ema15": 83389.68
    },
    "call": {
     "checks": [
@@ -136,7 +136,7 @@
      },
      {
       "name": "15-min trend up",
-      "ok": true
+      "ok": false
      },
      {
       "name": "Strong bullish candle",
@@ -147,7 +147,7 @@
       "ok": true
      }
     ],
-    "score": 4,
+    "score": 3,
     "total": 8
    },
    "put": {
@@ -192,7 +192,7 @@
   }
  },
  "errors": [],
- "updated_at": "2026-12-04T09:55:25",
+ "updated_at": "2026-12-04T10:00:25",
  "market": "OPEN",
  "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
