@@ -2,15 +2,15 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25736.5,
+   "price": 25729.95,
    "prev_close": 25698.9,
-   "change_pct": 0.15,
-   "bar_time": "2026-12-07T10:50:00",
+   "change_pct": 0.12,
+   "bar_time": "2026-12-07T10:55:00",
    "indicators": {
-    "rsi": 49.5,
-    "adx": 10.5,
-    "ema_fast": 25739.87,
-    "ema_slow": 25740.17,
+    "rsi": 47.7,
+    "adx": 10.6,
+    "ema_fast": 25737.89,
+    "ema_slow": 25739.24,
     "supertrend": 25689.79,
     "supertrend_dir": 1,
     "orh": 25788.95,
@@ -45,14 +45,14 @@
      },
      {
       "name": "Strong bullish candle",
-      "ok": true
+      "ok": false
      },
      {
       "name": "Not overextended",
       "ok": false
      }
     ],
-    "score": 3,
+    "score": 2,
     "total": 8
    },
    "put": {
@@ -97,20 +97,20 @@
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 83910.22,
+   "price": 83881.02,
    "prev_close": 83796.94,
-   "change_pct": 0.14,
-   "bar_time": "2026-12-07T10:40:23",
+   "change_pct": 0.1,
+   "bar_time": "2026-12-07T10:45:25",
    "indicators": {
-    "rsi": 50.9,
-    "adx": 12.8,
-    "ema_fast": 83895.04,
-    "ema_slow": 83900.76,
+    "rsi": 48.8,
+    "adx": 12.0,
+    "ema_fast": 83889.37,
+    "ema_slow": 83897.49,
     "supertrend": 83737.76,
     "supertrend_dir": 1,
     "orh": 84079.32,
     "orl": 83815.57,
-    "ema15": 83851.34
+    "ema15": 83854.17
    },
    "call": {
     "checks": [
@@ -144,10 +144,10 @@
      },
      {
       "name": "Not overextended",
-      "ok": true
+      "ok": false
      }
     ],
-    "score": 3,
+    "score": 2,
     "total": 8
    },
    "put": {
@@ -182,17 +182,17 @@
      },
      {
       "name": "Not overextended",
-      "ok": false
+      "ok": true
      }
     ],
-    "score": 1,
+    "score": 2,
     "total": 8
    },
    "open_trade": null
   }
  },
  "errors": [],
- "updated_at": "2026-12-07T10:50:25",
+ "updated_at": "2026-12-07T10:55:25",
  "market": "OPEN",
  "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
