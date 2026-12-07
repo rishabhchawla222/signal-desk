@@ -2,15 +2,15 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25738.45,
+   "price": 25740.6,
    "prev_close": 25698.9,
-   "change_pct": 0.15,
-   "bar_time": "2026-12-07T12:05:00",
+   "change_pct": 0.16,
+   "bar_time": "2026-12-07T12:10:00",
    "indicators": {
-    "rsi": 46.3,
-    "adx": 11.5,
-    "ema_fast": 25747.51,
-    "ema_slow": 25749.69,
+    "rsi": 47.1,
+    "adx": 12.1,
+    "ema_fast": 25746.12,
+    "ema_slow": 25748.87,
     "supertrend": 25715.15,
     "supertrend_dir": 1,
     "orh": 25788.95,
@@ -97,20 +97,20 @@
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 83911.89,
+   "price": 83877.44,
    "prev_close": 83796.94,
-   "change_pct": 0.14,
-   "bar_time": "2026-12-07T11:55:24",
+   "change_pct": 0.1,
+   "bar_time": "2026-12-07T12:00:24",
    "indicators": {
-    "rsi": 48.1,
-    "adx": 10.7,
-    "ema_fast": 83938.81,
-    "ema_slow": 83935.63,
+    "rsi": 45.2,
+    "adx": 11.6,
+    "ema_fast": 83920.26,
+    "ema_slow": 83927.1,
     "supertrend": 83814.77,
     "supertrend_dir": 1,
     "orh": 84079.32,
     "orl": 83815.57,
-    "ema15": 83882.46
+    "ema15": 83881.98
    },
    "call": {
     "checks": [
@@ -120,7 +120,7 @@
      },
      {
       "name": "EMA 9 above EMA 21",
-      "ok": true
+      "ok": false
      },
      {
       "name": "Supertrend bullish",
@@ -136,7 +136,7 @@
      },
      {
       "name": "15-min trend up",
-      "ok": true
+      "ok": false
      },
      {
       "name": "Strong bullish candle",
@@ -147,7 +147,7 @@
       "ok": false
      }
     ],
-    "score": 3,
+    "score": 1,
     "total": 8
    },
    "put": {
@@ -158,7 +158,7 @@
      },
      {
       "name": "EMA 9 below EMA 21",
-      "ok": false
+      "ok": true
      },
      {
       "name": "Supertrend bearish",
@@ -174,7 +174,7 @@
      },
      {
       "name": "15-min trend down",
-      "ok": false
+      "ok": true
      },
      {
       "name": "Strong bearish candle",
@@ -185,14 +185,14 @@
       "ok": true
      }
     ],
-    "score": 1,
+    "score": 3,
     "total": 8
    },
    "open_trade": null
   }
  },
  "errors": [],
- "updated_at": "2026-12-07T12:05:25",
+ "updated_at": "2026-12-07T12:10:25",
  "market": "OPEN",
  "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
