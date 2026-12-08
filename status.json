@@ -2,15 +2,15 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 26007.15,
+   "price": 25994.7,
    "prev_close": 25845.65,
-   "change_pct": 0.62,
-   "bar_time": "2026-12-08T13:30:00",
+   "change_pct": 0.58,
+   "bar_time": "2026-12-08T13:35:00",
    "indicators": {
-    "rsi": 44.9,
-    "adx": 21.2,
-    "ema_fast": 26016.58,
-    "ema_slow": 26029.06,
+    "rsi": 42.5,
+    "adx": 20.0,
+    "ema_fast": 26012.2,
+    "ema_slow": 26025.93,
     "supertrend": 26085.29,
     "supertrend_dir": -1,
     "orh": 25944.15,
@@ -37,7 +37,7 @@
      },
      {
       "name": "ADX \u2265 20 (trending)",
-      "ok": true
+      "ok": false
      },
      {
       "name": "15-min trend up",
@@ -52,7 +52,7 @@
       "ok": false
      }
     ],
-    "score": 3,
+    "score": 2,
     "total": 8
    },
    "put": {
@@ -75,7 +75,7 @@
      },
      {
       "name": "ADX \u2265 20 (trending)",
-      "ok": true
+      "ok": false
      },
      {
       "name": "15-min trend down",
@@ -90,22 +90,22 @@
       "ok": true
      }
     ],
-    "score": 6,
+    "score": 5,
     "total": 8
    },
    "open_trade": null
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 84869.7,
+   "price": 84765.96,
    "prev_close": 84199.85,
-   "change_pct": 0.8,
-   "bar_time": "2026-12-08T13:20:24",
+   "change_pct": 0.67,
+   "bar_time": "2026-12-08T13:25:23",
    "indicators": {
-    "rsi": 48.9,
-    "adx": 20.1,
-    "ema_fast": 84861.02,
-    "ema_slow": 84888.22,
+    "rsi": 42.5,
+    "adx": 18.3,
+    "ema_fast": 84821.9,
+    "ema_slow": 84866.72,
     "supertrend": 85010.69,
     "supertrend_dir": -1,
     "orh": 84552.65,
@@ -132,7 +132,7 @@
      },
      {
       "name": "ADX \u2265 20 (trending)",
-      "ok": true
+      "ok": false
      },
      {
       "name": "15-min trend up",
@@ -147,7 +147,7 @@
       "ok": false
      }
     ],
-    "score": 3,
+    "score": 2,
     "total": 8
    },
    "put": {
@@ -166,11 +166,11 @@
      },
      {
       "name": "RSI 25\u201345",
-      "ok": false
+      "ok": true
      },
      {
       "name": "ADX \u2265 20 (trending)",
-      "ok": true
+      "ok": false
      },
      {
       "name": "15-min trend down",
@@ -192,7 +192,7 @@
   }
  },
  "errors": [],
- "updated_at": "2026-12-08T13:30:25",
+ "updated_at": "2026-12-08T13:35:25",
  "market": "OPEN",
  "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
