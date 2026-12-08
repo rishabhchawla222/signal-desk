@@ -2,16 +2,16 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25969.4,
+   "price": 25976.65,
    "prev_close": 25845.65,
-   "change_pct": 0.48,
-   "bar_time": "2026-12-08T09:45:00",
+   "change_pct": 0.51,
+   "bar_time": "2026-12-08T09:50:00",
    "indicators": {
-    "rsi": 87.3,
-    "adx": 49.8,
-    "ema_fast": 25916.32,
-    "ema_slow": 25859.49,
-    "supertrend": 25876.75,
+    "rsi": 87.8,
+    "adx": 52.4,
+    "ema_fast": 25928.39,
+    "ema_slow": 25870.14,
+    "supertrend": 25894.18,
     "supertrend_dir": 1,
     "orh": 25944.15,
     "orl": 25876.4,
@@ -97,16 +97,16 @@
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 84537.6,
+   "price": 84615.01,
    "prev_close": 84199.85,
-   "change_pct": 0.4,
-   "bar_time": "2026-12-08T09:35:24",
+   "change_pct": 0.49,
+   "bar_time": "2026-12-08T09:40:24",
    "indicators": {
-    "rsi": 82.0,
-    "adx": 22.3,
-    "ema_fast": 84349.53,
-    "ema_slow": 84196.15,
-    "supertrend": 84105.6,
+    "rsi": 83.9,
+    "adx": 23.5,
+    "ema_fast": 84410.82,
+    "ema_slow": 84238.46,
+    "supertrend": 84193.59,
     "supertrend_dir": 1,
     "orh": 84552.65,
     "orl": 84343.54,
@@ -116,7 +116,7 @@
     "checks": [
      {
       "name": "Breakout above opening range",
-      "ok": false
+      "ok": true
      },
      {
       "name": "EMA 9 above EMA 21",
@@ -147,7 +147,7 @@
       "ok": false
      }
     ],
-    "score": 4,
+    "score": 5,
     "total": 8
    },
    "put": {
@@ -192,7 +192,7 @@
   }
  },
  "errors": [],
- "updated_at": "2026-12-08T09:45:25",
+ "updated_at": "2026-12-08T09:50:25",
  "market": "OPEN",
  "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
