@@ -2,15 +2,15 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25874.7,
+   "price": 25879.9,
    "prev_close": 25932.25,
-   "change_pct": -0.22,
-   "bar_time": "2026-12-09T14:05:00",
+   "change_pct": -0.2,
+   "bar_time": "2026-12-09T14:10:00",
    "indicators": {
-    "rsi": 41.5,
+    "rsi": 43.5,
     "adx": 25.4,
-    "ema_fast": 25872.93,
-    "ema_slow": 25892.9,
+    "ema_fast": 25874.33,
+    "ema_slow": 25891.72,
     "supertrend": 25916.45,
     "supertrend_dir": -1,
     "orh": 25997.4,
@@ -97,20 +97,20 @@
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 84334.63,
+   "price": 84264.77,
    "prev_close": 84539.04,
-   "change_pct": -0.24,
-   "bar_time": "2026-12-09T13:55:23",
+   "change_pct": -0.32,
+   "bar_time": "2026-12-09T14:00:23",
    "indicators": {
-    "rsi": 36.8,
-    "adx": 24.9,
-    "ema_fast": 84370.39,
-    "ema_slow": 84443.29,
-    "supertrend": 84520.15,
+    "rsi": 32.4,
+    "adx": 26.2,
+    "ema_fast": 84340.95,
+    "ema_slow": 84422.76,
+    "supertrend": 84469.92,
     "supertrend_dir": -1,
     "orh": 84788.83,
     "orl": 84525.39,
-    "ema15": 84542.75
+    "ema15": 84516.28
    },
    "call": {
     "checks": [
@@ -192,7 +192,7 @@
   }
  },
  "errors": [],
- "updated_at": "2026-12-09T14:05:25",
+ "updated_at": "2026-12-09T14:10:25",
  "market": "OPEN",
  "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
