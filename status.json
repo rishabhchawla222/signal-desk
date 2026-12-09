@@ -2,16 +2,16 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25925.85,
+   "price": 25926.95,
    "prev_close": 25932.25,
    "change_pct": -0.02,
-   "bar_time": "2026-12-09T10:30:00",
+   "bar_time": "2026-12-09T10:35:00",
    "indicators": {
-    "rsi": 39.6,
-    "adx": 15.2,
-    "ema_fast": 25963.37,
-    "ema_slow": 25970.56,
-    "supertrend": 26029.63,
+    "rsi": 39.8,
+    "adx": 16.0,
+    "ema_fast": 25956.09,
+    "ema_slow": 25966.59,
+    "supertrend": 26013.28,
     "supertrend_dir": -1,
     "orh": 25997.4,
     "orl": 25913.3,
@@ -83,29 +83,29 @@
      },
      {
       "name": "Strong bearish candle",
-      "ok": true
+      "ok": false
      },
      {
       "name": "Not overextended",
       "ok": false
      }
     ],
-    "score": 5,
+    "score": 4,
     "total": 8
    },
    "open_trade": null
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 84731.01,
+   "price": 84680.75,
    "prev_close": 84539.04,
-   "change_pct": 0.23,
-   "bar_time": "2026-12-09T10:20:23",
+   "change_pct": 0.17,
+   "bar_time": "2026-12-09T10:25:23",
    "indicators": {
-    "rsi": 51.7,
-    "adx": 17.9,
-    "ema_fast": 84722.28,
-    "ema_slow": 84708.8,
+    "rsi": 48.2,
+    "adx": 17.1,
+    "ema_fast": 84705.25,
+    "ema_slow": 84701.75,
     "supertrend": 84587.4,
     "supertrend_dir": 1,
     "orh": 84788.83,
@@ -136,7 +136,7 @@
      },
      {
       "name": "15-min trend up",
-      "ok": true
+      "ok": false
      },
      {
       "name": "Strong bullish candle",
@@ -144,10 +144,10 @@
      },
      {
       "name": "Not overextended",
-      "ok": true
+      "ok": false
      }
     ],
-    "score": 4,
+    "score": 2,
     "total": 8
    },
    "put": {
@@ -182,17 +182,17 @@
      },
      {
       "name": "Not overextended",
-      "ok": false
+      "ok": true
      }
     ],
-    "score": 0,
+    "score": 1,
     "total": 8
    },
    "open_trade": null
   }
  },
  "errors": [],
- "updated_at": "2026-12-09T10:30:25",
+ "updated_at": "2026-12-09T10:35:25",
  "market": "OPEN",
  "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
