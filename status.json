@@ -2,15 +2,15 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25905.5,
+   "price": 25919.0,
    "prev_close": 25932.25,
-   "change_pct": -0.1,
-   "bar_time": "2026-12-09T15:00:00",
+   "change_pct": -0.05,
+   "bar_time": "2026-12-09T15:05:00",
    "indicators": {
-    "rsi": 50.7,
-    "adx": 23.8,
-    "ema_fast": 25909.47,
-    "ema_slow": 25902.21,
+    "rsi": 54.4,
+    "adx": 22.9,
+    "ema_fast": 25911.37,
+    "ema_slow": 25903.73,
     "supertrend": 25876.03,
     "supertrend_dir": 1,
     "orh": 25997.4,
@@ -45,21 +45,21 @@
      },
      {
       "name": "Strong bullish candle",
-      "ok": false
+      "ok": true
      },
      {
       "name": "Not overextended",
       "ok": true
      }
     ],
-    "score": 4,
+    "score": 5,
     "total": 8
    },
    "put": {
     "checks": [
      {
       "name": "Breakdown below opening range",
-      "ok": true
+      "ok": false
      },
      {
       "name": "EMA 9 below EMA 21",
@@ -79,34 +79,34 @@
      },
      {
       "name": "15-min trend down",
-      "ok": true
+      "ok": false
      },
      {
       "name": "Strong bearish candle",
-      "ok": true
+      "ok": false
      },
      {
       "name": "Not overextended",
       "ok": false
      }
     ],
-    "score": 4,
+    "score": 1,
     "total": 8
    },
    "open_trade": null
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 84517.82,
+   "price": 84547.71,
    "prev_close": 84539.04,
-   "change_pct": -0.03,
-   "bar_time": "2026-12-09T14:50:24",
+   "change_pct": 0.01,
+   "bar_time": "2026-12-09T14:55:23",
    "indicators": {
-    "rsi": 57.3,
+    "rsi": 59.5,
     "adx": 23.8,
-    "ema_fast": 84450.31,
-    "ema_slow": 84433.92,
-    "supertrend": 84330.98,
+    "ema_fast": 84474.37,
+    "ema_slow": 84446.64,
+    "supertrend": 84369.1,
     "supertrend_dir": 1,
     "orh": 84788.83,
     "orl": 84525.39,
@@ -154,7 +154,7 @@
     "checks": [
      {
       "name": "Breakdown below opening range",
-      "ok": true
+      "ok": false
      },
      {
       "name": "EMA 9 below EMA 21",
@@ -185,14 +185,14 @@
       "ok": false
      }
     ],
-    "score": 2,
+    "score": 1,
     "total": 8
    },
    "open_trade": null
   }
  },
  "errors": [],
- "updated_at": "2026-12-09T15:00:25",
+ "updated_at": "2026-12-09T15:05:25",
  "market": "OPEN",
  "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
