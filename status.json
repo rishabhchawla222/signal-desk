@@ -2,20 +2,20 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25918.6,
+   "price": 25903.6,
    "prev_close": 25911.65,
-   "change_pct": 0.03,
-   "bar_time": "2026-12-10T10:10:00",
+   "change_pct": -0.03,
+   "bar_time": "2026-12-10T10:15:00",
    "indicators": {
-    "rsi": 50.7,
-    "adx": 19.4,
-    "ema_fast": 25913.52,
-    "ema_slow": 25916.11,
+    "rsi": 47.3,
+    "adx": 19.1,
+    "ema_fast": 25911.53,
+    "ema_slow": 25914.98,
     "supertrend": 25988.14,
     "supertrend_dir": -1,
     "orh": 25997.3,
     "orl": 25832.65,
-    "ema15": 25918.47
+    "ema15": 25917.05
    },
    "call": {
     "checks": [
@@ -49,10 +49,10 @@
      },
      {
       "name": "Not overextended",
-      "ok": true
+      "ok": false
      }
     ],
-    "score": 1,
+    "score": 0,
     "total": 8
    },
    "put": {
@@ -79,38 +79,38 @@
      },
      {
       "name": "15-min trend down",
-      "ok": false
+      "ok": true
      },
      {
       "name": "Strong bearish candle",
-      "ok": false
+      "ok": true
      },
      {
       "name": "Not overextended",
-      "ok": false
+      "ok": true
      }
     ],
-    "score": 2,
+    "score": 5,
     "total": 8
    },
    "open_trade": null
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 84398.31,
+   "price": 84420.99,
    "prev_close": 84492.79,
-   "change_pct": -0.11,
-   "bar_time": "2026-12-10T10:00:23",
+   "change_pct": -0.08,
+   "bar_time": "2026-12-10T10:05:24",
    "indicators": {
-    "rsi": 42.0,
-    "adx": 19.9,
-    "ema_fast": 84503.76,
-    "ema_slow": 84507.3,
+    "rsi": 44.2,
+    "adx": 18.7,
+    "ema_fast": 84484.8,
+    "ema_slow": 84498.21,
     "supertrend": 84376.32,
     "supertrend_dir": 1,
     "orh": 84777.29,
     "orl": 84221.74,
-    "ema15": 84508.35
+    "ema15": 84506.92
    },
    "call": {
     "checks": [
@@ -192,7 +192,7 @@
   }
  },
  "errors": [],
- "updated_at": "2026-12-10T10:10:25",
+ "updated_at": "2026-12-10T10:15:25",
  "market": "OPEN",
  "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
