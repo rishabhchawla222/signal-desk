@@ -2,15 +2,15 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25945.35,
+   "price": 25946.6,
    "prev_close": 25911.65,
    "change_pct": 0.13,
-   "bar_time": "2026-12-10T09:20:00",
+   "bar_time": "2026-12-10T09:25:00",
    "indicators": {
-    "rsi": 61.4,
-    "adx": 19.5,
-    "ema_fast": 25919.04,
-    "ema_slow": 25910.74,
+    "rsi": 61.7,
+    "adx": 21.2,
+    "ema_fast": 25924.55,
+    "ema_slow": 25914.0,
     "supertrend": 25876.03,
     "supertrend_dir": 1,
     "orh": null,
@@ -37,7 +37,7 @@
      },
      {
       "name": "ADX \u2265 20 (trending)",
-      "ok": false
+      "ok": true
      },
      {
       "name": "15-min trend up",
@@ -45,7 +45,7 @@
      },
      {
       "name": "Strong bullish candle",
-      "ok": true
+      "ok": false
      },
      {
       "name": "Not overextended",
@@ -75,7 +75,7 @@
      },
      {
       "name": "ADX \u2265 20 (trending)",
-      "ok": false
+      "ok": true
      },
      {
       "name": "15-min trend down",
@@ -90,7 +90,7 @@
       "ok": false
      }
     ],
-    "score": 0,
+    "score": 1,
     "total": 8
    },
    "open_trade": null
@@ -192,7 +192,7 @@
   }
  },
  "errors": [],
- "updated_at": "2026-12-10T09:20:22",
+ "updated_at": "2026-12-10T09:25:25",
  "market": "OPEN",
  "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
