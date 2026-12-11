@@ -2,20 +2,20 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25677.9,
+   "price": 25640.35,
    "prev_close": 25722.45,
-   "change_pct": -0.17,
-   "bar_time": "2026-12-11T11:10:00",
+   "change_pct": -0.32,
+   "bar_time": "2026-12-11T11:15:00",
    "indicators": {
-    "rsi": 45.3,
-    "adx": 24.3,
-    "ema_fast": 25672.45,
-    "ema_slow": 25687.41,
+    "rsi": 37.8,
+    "adx": 24.1,
+    "ema_fast": 25666.03,
+    "ema_slow": 25683.14,
     "supertrend": 25629.9,
     "supertrend_dir": 1,
     "orh": 25680.35,
     "orl": 25551.55,
-    "ema15": 25743.86
+    "ema15": 25734.0
    },
    "call": {
     "checks": [
@@ -71,7 +71,7 @@
      },
      {
       "name": "RSI 25\u201345",
-      "ok": false
+      "ok": true
      },
      {
       "name": "ADX \u2265 20 (trending)",
@@ -87,7 +87,7 @@
      },
      {
       "name": "Not overextended",
-      "ok": true
+      "ok": false
      }
     ],
     "score": 5,
@@ -97,20 +97,20 @@
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 83607.98,
+   "price": 83683.4,
    "prev_close": 83968.37,
-   "change_pct": -0.43,
-   "bar_time": "2026-12-11T11:00:24",
+   "change_pct": -0.34,
+   "bar_time": "2026-12-11T11:05:24",
    "indicators": {
-    "rsi": 34.1,
-    "adx": 19.8,
-    "ema_fast": 83669.98,
-    "ema_slow": 83756.31,
-    "supertrend": 83897.68,
+    "rsi": 41.5,
+    "adx": 18.1,
+    "ema_fast": 83686.61,
+    "ema_slow": 83756.89,
+    "supertrend": 83926.84,
     "supertrend_dir": -1,
     "orh": 83713.39,
     "orl": 83335.82,
-    "ema15": 83942.83
+    "ema15": 83951.14
    },
    "call": {
     "checks": [
@@ -182,17 +182,17 @@
      },
      {
       "name": "Not overextended",
-      "ok": false
+      "ok": true
      }
     ],
-    "score": 4,
+    "score": 5,
     "total": 8
    },
    "open_trade": null
   }
  },
  "errors": [],
- "updated_at": "2026-12-11T11:10:25",
+ "updated_at": "2026-12-11T11:15:25",
  "market": "OPEN",
  "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
