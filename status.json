@@ -2,26 +2,26 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25662.55,
+   "price": 25697.45,
    "prev_close": 25722.45,
-   "change_pct": -0.23,
-   "bar_time": "2026-12-11T11:40:00",
+   "change_pct": -0.1,
+   "bar_time": "2026-12-11T11:45:00",
    "indicators": {
-    "rsi": 45.1,
-    "adx": 22.3,
-    "ema_fast": 25662.39,
-    "ema_slow": 25674.51,
+    "rsi": 53.3,
+    "adx": 21.1,
+    "ema_fast": 25669.4,
+    "ema_slow": 25676.6,
     "supertrend": 25629.9,
     "supertrend_dir": 1,
     "orh": 25680.35,
     "orl": 25551.55,
-    "ema15": 25727.54
+    "ema15": 25724.68
    },
    "call": {
     "checks": [
      {
       "name": "Breakout above opening range",
-      "ok": false
+      "ok": true
      },
      {
       "name": "EMA 9 above EMA 21",
@@ -45,14 +45,14 @@
      },
      {
       "name": "Strong bullish candle",
-      "ok": false
+      "ok": true
      },
      {
       "name": "Not overextended",
-      "ok": false
+      "ok": true
      }
     ],
-    "score": 2,
+    "score": 5,
     "total": 8
    },
    "put": {
@@ -87,30 +87,30 @@
      },
      {
       "name": "Not overextended",
-      "ok": true
+      "ok": false
      }
     ],
-    "score": 4,
+    "score": 3,
     "total": 8
    },
    "open_trade": null
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 83624.25,
+   "price": 83664.27,
    "prev_close": 83968.37,
-   "change_pct": -0.41,
-   "bar_time": "2026-12-11T11:30:23",
+   "change_pct": -0.36,
+   "bar_time": "2026-12-11T11:35:24",
    "indicators": {
-    "rsi": 41.2,
+    "rsi": 44.3,
     "adx": 17.9,
-    "ema_fast": 83654.8,
-    "ema_slow": 83714.75,
-    "supertrend": 83900.96,
+    "ema_fast": 83661.32,
+    "ema_slow": 83712.55,
+    "supertrend": 83917.49,
     "supertrend_dir": -1,
     "orh": 83713.39,
     "orl": 83335.82,
-    "ema15": 83888.07
+    "ema15": 83890.82
    },
    "call": {
     "checks": [
@@ -192,7 +192,7 @@
   }
  },
  "errors": [],
- "updated_at": "2026-12-11T11:40:25",
+ "updated_at": "2026-12-11T11:45:25",
  "market": "OPEN",
  "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
