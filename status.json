@@ -2,20 +2,20 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25889.35,
+   "price": 25884.65,
    "prev_close": 25942.55,
-   "change_pct": -0.21,
-   "bar_time": "2026-12-14T12:40:00",
+   "change_pct": -0.22,
+   "bar_time": "2026-12-14T12:45:00",
    "indicators": {
-    "rsi": 55.1,
-    "adx": 25.5,
-    "ema_fast": 25850.94,
-    "ema_slow": 25863.37,
-    "supertrend": 25795.06,
+    "rsi": 53.9,
+    "adx": 24.4,
+    "ema_fast": 25857.69,
+    "ema_slow": 25865.31,
+    "supertrend": 25815.38,
     "supertrend_dir": 1,
     "orh": 26045.05,
     "orl": 25897.15,
-    "ema15": 25872.15
+    "ema15": 25873.34
    },
    "call": {
     "checks": [
@@ -33,7 +33,7 @@
      },
      {
       "name": "RSI 55\u201375",
-      "ok": true
+      "ok": false
      },
      {
       "name": "ADX \u2265 20 (trending)",
@@ -41,18 +41,18 @@
      },
      {
       "name": "15-min trend up",
-      "ok": false
+      "ok": true
      },
      {
       "name": "Strong bullish candle",
-      "ok": true
+      "ok": false
      },
      {
       "name": "Not overextended",
       "ok": true
      }
     ],
-    "score": 5,
+    "score": 4,
     "total": 8
    },
    "put": {
@@ -83,34 +83,34 @@
      },
      {
       "name": "Strong bearish candle",
-      "ok": false
+      "ok": true
      },
      {
       "name": "Not overextended",
       "ok": false
      }
     ],
-    "score": 3,
+    "score": 4,
     "total": 8
    },
    "open_trade": null
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 84166.98,
+   "price": 84272.62,
    "prev_close": 84623.69,
-   "change_pct": -0.54,
-   "bar_time": "2026-12-14T12:30:24",
+   "change_pct": -0.41,
+   "bar_time": "2026-12-14T12:35:23",
    "indicators": {
-    "rsi": 35.0,
-    "adx": 36.3,
-    "ema_fast": 84221.1,
-    "ema_slow": 84308.54,
+    "rsi": 44.9,
+    "adx": 34.2,
+    "ema_fast": 84242.12,
+    "ema_slow": 84310.8,
     "supertrend": 84360.86,
     "supertrend_dir": -1,
     "orh": 84964.64,
     "orl": 84474.04,
-    "ema15": 84360.53
+    "ema15": 84366.91
    },
    "call": {
     "checks": [
@@ -182,17 +182,17 @@
      },
      {
       "name": "Not overextended",
-      "ok": false
+      "ok": true
      }
     ],
-    "score": 6,
+    "score": 7,
     "total": 8
    },
    "open_trade": null
   }
  },
  "errors": [],
- "updated_at": "2026-12-14T12:40:25",
+ "updated_at": "2026-12-14T12:45:25",
  "market": "OPEN",
  "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
