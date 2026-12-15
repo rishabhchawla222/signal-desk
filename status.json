@@ -2,20 +2,20 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25892.1,
+   "price": 25895.5,
    "prev_close": 25885.85,
-   "change_pct": 0.02,
-   "bar_time": "2026-12-15T11:25:00",
+   "change_pct": 0.04,
+   "bar_time": "2026-12-15T11:30:00",
    "indicators": {
-    "rsi": 54.5,
-    "adx": 11.0,
-    "ema_fast": 25871.77,
-    "ema_slow": 25869.88,
+    "rsi": 55.2,
+    "adx": 11.4,
+    "ema_fast": 25876.51,
+    "ema_slow": 25872.21,
     "supertrend": 25944.83,
     "supertrend_dir": -1,
     "orh": 26049.4,
     "orl": 25948.45,
-    "ema15": 25864.98
+    "ema15": 25867.89
    },
    "call": {
     "checks": [
@@ -33,7 +33,7 @@
      },
      {
       "name": "RSI 55\u201375",
-      "ok": false
+      "ok": true
      },
      {
       "name": "ADX \u2265 20 (trending)",
@@ -41,18 +41,18 @@
      },
      {
       "name": "15-min trend up",
-      "ok": false
+      "ok": true
      },
      {
       "name": "Strong bullish candle",
-      "ok": true
+      "ok": false
      },
      {
       "name": "Not overextended",
       "ok": true
      }
     ],
-    "score": 3,
+    "score": 4,
     "total": 8
    },
    "put": {
@@ -97,20 +97,20 @@
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 84277.35,
+   "price": 84336.94,
    "prev_close": 84350.37,
-   "change_pct": -0.09,
-   "bar_time": "2026-12-15T11:15:23",
+   "change_pct": -0.02,
+   "bar_time": "2026-12-15T11:20:23",
    "indicators": {
-    "rsi": 45.2,
-    "adx": 14.6,
-    "ema_fast": 84314.69,
-    "ema_slow": 84343.11,
-    "supertrend": 84553.75,
+    "rsi": 48.9,
+    "adx": 14.0,
+    "ema_fast": 84327.82,
+    "ema_slow": 84347.03,
+    "supertrend": 84592.49,
     "supertrend_dir": -1,
     "orh": 84982.1,
     "orl": 84641.68,
-    "ema15": 84344.24
+    "ema15": 84349.41
    },
    "call": {
     "checks": [
@@ -192,7 +192,7 @@
   }
  },
  "errors": [],
- "updated_at": "2026-12-15T11:25:25",
+ "updated_at": "2026-12-15T11:30:25",
  "market": "OPEN",
  "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
