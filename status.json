@@ -2,20 +2,20 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25668.05,
+   "price": 25664.0,
    "prev_close": 25939.55,
-   "change_pct": -1.05,
-   "bar_time": "2026-12-16T14:10:00",
+   "change_pct": -1.06,
+   "bar_time": "2026-12-16T14:15:00",
    "indicators": {
-    "rsi": 34.1,
-    "adx": 34.1,
-    "ema_fast": 25694.97,
-    "ema_slow": 25707.94,
-    "supertrend": 25736.92,
+    "rsi": 33.2,
+    "adx": 35.5,
+    "ema_fast": 25688.78,
+    "ema_slow": 25703.95,
+    "supertrend": 25720.28,
     "supertrend_dir": -1,
     "orh": 25880.4,
     "orl": 25791.15,
-    "ema15": 25759.51
+    "ema15": 25750.41
    },
    "call": {
     "checks": [
@@ -83,14 +83,14 @@
      },
      {
       "name": "Strong bearish candle",
-      "ok": true
+      "ok": false
      },
      {
       "name": "Not overextended",
       "ok": false
      }
     ],
-    "score": 7,
+    "score": 6,
     "total": 8
    },
    "open_trade": {
@@ -102,10 +102,10 @@
     "entry_time": "2026-12-16T13:35:00",
     "entry": 25696.2,
     "risk": 33.17,
-    "sl": 25729.37,
+    "sl": 25696.2,
     "initial_sl": 25729.37,
     "target": 25646.44,
-    "breakeven": false,
+    "breakeven": true,
     "status": "OPEN",
     "valid_until": "2026-12-16T13:45:00",
     "chase_limit": 25686.25,
@@ -140,26 +140,28 @@
      "iv": 13.4,
      "delta": -0.47,
      "time": "2026-12-16T13:35:25",
-     "spot_now": 25696.5
+     "spot_now": 25696.5,
+     "now": 179.8,
+     "now_estimated": false
     }
    }
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 83703.41,
+   "price": 83655.1,
    "prev_close": 84489.0,
-   "change_pct": -0.93,
-   "bar_time": "2026-12-16T14:00:24",
+   "change_pct": -0.99,
+   "bar_time": "2026-12-16T14:05:25",
    "indicators": {
-    "rsi": 43.1,
-    "adx": 32.5,
-    "ema_fast": 83722.27,
-    "ema_slow": 83747.13,
-    "supertrend": 83846.75,
+    "rsi": 39.3,
+    "adx": 33.4,
+    "ema_fast": 83703.71,
+    "ema_slow": 83736.11,
+    "supertrend": 83839.56,
     "supertrend_dir": -1,
     "orh": 84332.45,
     "orl": 84071.06,
-    "ema15": 83906.8
+    "ema15": 83903.75
    },
    "call": {
     "checks": [
@@ -231,17 +233,17 @@
      },
      {
       "name": "Not overextended",
-      "ok": true
+      "ok": false
      }
     ],
-    "score": 7,
+    "score": 6,
     "total": 8
    },
    "open_trade": null
   }
  },
  "errors": [],
- "updated_at": "2026-12-16T14:10:25",
+ "updated_at": "2026-12-16T14:15:26",
  "market": "OPEN",
  "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
