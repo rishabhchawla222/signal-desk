@@ -1788,7 +1788,7 @@
   "initial_sl": 25831.48,
   "target": 25719.91,
   "breakeven": true,
-  "status": "OPEN",
+  "status": "CLOSED",
   "valid_until": "2026-12-16T11:05:00",
   "chase_limit": 25773.46,
   "reasons": [
@@ -1824,17 +1824,28 @@
    "time": "2026-12-16T10:55:25",
    "spot_now": 25788.8,
    "now": 184.9,
-   "now_estimated": false
+   "now_estimated": false,
+   "exit_price": 216.5,
+   "exit_price_estimated": false,
+   "pnl": 43.4
   },
   "late": false,
   "auto": {
-   "status": "bought",
+   "status": "sold",
    "qty": 65,
-   "price": 173.25,
-   "charges": 28.61,
+   "price": 216.25,
+   "buy_price": 173.25,
    "estimated": false,
-   "time": "2026-12-16T10:55:26",
-   "cash_after": 1009487.25
-  }
+   "net": 2715.88,
+   "charges": 79.12,
+   "time": "2026-12-16T12:15:26",
+   "cash_after": 1023492.99
+  },
+  "exit_time": "2026-12-16T12:15:00",
+  "exit": 25719.91,
+  "outcome": "TARGET",
+  "note": "Target hit",
+  "points": 66.94,
+  "r_multiple": 1.5
  }
 ]
