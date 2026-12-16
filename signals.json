@@ -1774,5 +1774,65 @@
   "note": "Square-off time",
   "points": 0.55,
   "r_multiple": 0.01
+ },
+ {
+  "id": "NIFTY-20261216-1055-PUT",
+  "index": "NIFTY",
+  "side": "PUT",
+  "option": "NIFTY 25800 PE",
+  "strike": 25800,
+  "entry_time": "2026-12-16T10:55:00",
+  "entry": 25786.85,
+  "risk": 44.63,
+  "sl": 25831.48,
+  "initial_sl": 25831.48,
+  "target": 25719.91,
+  "breakeven": false,
+  "status": "OPEN",
+  "valid_until": "2026-12-16T11:05:00",
+  "chase_limit": 25773.46,
+  "reasons": [
+   "Breakdown below opening range",
+   "EMA 9 below EMA 21",
+   "Supertrend bearish",
+   "RSI 25\u201345",
+   "ADX \u2265 20 (trending)",
+   "15-min trend down",
+   "Strong bearish candle",
+   "Not overextended"
+  ],
+  "indicators": {
+   "rsi": 41.8,
+   "adx": 32.8,
+   "ema_fast": 25793.49,
+   "ema_slow": 25807.22,
+   "supertrend": 25832.23
+  },
+  "premium": {
+   "source": "NSE live",
+   "estimated": false,
+   "expiry": "2026-12-22",
+   "price": 173.1,
+   "ltp": 173,
+   "bid": 173,
+   "ask": 173.25,
+   "buy_upto": 178.45,
+   "sl": 153.35,
+   "target": 208.35,
+   "iv": 13.6,
+   "delta": -0.48,
+   "time": "2026-12-16T10:55:25",
+   "spot_now": 25788.8
+  },
+  "late": false,
+  "auto": {
+   "status": "bought",
+   "qty": 65,
+   "price": 173.25,
+   "charges": 28.61,
+   "estimated": false,
+   "time": "2026-12-16T10:55:26",
+   "cash_after": 1009487.25
+  }
  }
 ]
