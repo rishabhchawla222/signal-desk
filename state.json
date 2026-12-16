@@ -13,10 +13,10 @@
     "entry_time": "2026-12-16T10:55:00",
     "entry": 25786.85,
     "risk": 44.63,
-    "sl": 25831.48,
+    "sl": 25786.85,
     "initial_sl": 25831.48,
     "target": 25719.91,
-    "breakeven": false,
+    "breakeven": true,
     "status": "OPEN",
     "valid_until": "2026-12-16T11:05:00",
     "chase_limit": 25773.46,
@@ -51,17 +51,19 @@
      "iv": 13.6,
      "delta": -0.48,
      "time": "2026-12-16T10:55:25",
-     "spot_now": 25788.8
+     "spot_now": 25788.8,
+     "now": 184.9,
+     "now_estimated": false
     }
    },
-   "last_bar": "2026-12-16T11:45:00"
+   "last_bar": "2026-12-16T11:50:00"
   },
   "SENSEX": {
    "date": "2026-12-16",
    "trades_today": 0,
    "last_loss_end": null,
    "open": null,
-   "last_bar": "2026-12-16T11:35:24"
+   "last_bar": "2026-12-16T11:40:25"
   }
  },
  "summary_sent": "2026-11-03"
