@@ -2,15 +2,15 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25757.7,
+   "price": 25749.7,
    "prev_close": 25939.55,
-   "change_pct": -0.7,
-   "bar_time": "2026-12-16T12:00:00",
+   "change_pct": -0.73,
+   "bar_time": "2026-12-16T12:05:00",
    "indicators": {
-    "rsi": 40.6,
-    "adx": 33.7,
-    "ema_fast": 25767.71,
-    "ema_slow": 25780.81,
+    "rsi": 38.7,
+    "adx": 33.6,
+    "ema_fast": 25764.11,
+    "ema_slow": 25777.98,
     "supertrend": 25820.93,
     "supertrend_dir": -1,
     "orh": 25880.4,
@@ -45,14 +45,14 @@
      },
      {
       "name": "Strong bullish candle",
-      "ok": true
+      "ok": false
      },
      {
       "name": "Not overextended",
       "ok": false
      }
     ],
-    "score": 2,
+    "score": 1,
     "total": 8
    },
    "put": {
@@ -83,14 +83,14 @@
      },
      {
       "name": "Strong bearish candle",
-      "ok": false
+      "ok": true
      },
      {
       "name": "Not overextended",
       "ok": true
      }
     ],
-    "score": 7,
+    "score": 8,
     "total": 8
    },
    "open_trade": {
@@ -148,16 +148,16 @@
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 83977.75,
+   "price": 83885.57,
    "prev_close": 84489.0,
-   "change_pct": -0.61,
-   "bar_time": "2026-12-16T11:50:23",
+   "change_pct": -0.71,
+   "bar_time": "2026-12-16T11:55:24",
    "indicators": {
-    "rsi": 46.3,
+    "rsi": 40.0,
     "adx": 31.3,
-    "ema_fast": 83965.26,
-    "ema_slow": 83991.68,
-    "supertrend": 84114.93,
+    "ema_fast": 83936.71,
+    "ema_slow": 83975.52,
+    "supertrend": 84098.55,
     "supertrend_dir": -1,
     "orh": 84332.45,
     "orl": 84071.06,
@@ -217,7 +217,7 @@
      },
      {
       "name": "RSI 25\u201345",
-      "ok": false
+      "ok": true
      },
      {
       "name": "ADX \u2265 20 (trending)",
@@ -236,14 +236,14 @@
       "ok": true
      }
     ],
-    "score": 6,
+    "score": 7,
     "total": 8
    },
    "open_trade": null
   }
  },
  "errors": [],
- "updated_at": "2026-12-16T12:00:25",
+ "updated_at": "2026-12-16T12:05:25",
  "market": "OPEN",
  "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
