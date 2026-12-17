@@ -97,15 +97,15 @@
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 83523.76,
+   "price": 83527.32,
    "prev_close": 83528.24,
-   "change_pct": -0.01,
-   "bar_time": "2026-12-17T14:10:24",
+   "change_pct": -0.0,
+   "bar_time": "2026-12-17T14:10:55",
    "indicators": {
-    "rsi": 54.9,
+    "rsi": 55.2,
     "adx": 12.5,
-    "ema_fast": 83484.2,
-    "ema_slow": 83475.94,
+    "ema_fast": 83484.91,
+    "ema_slow": 83476.27,
     "supertrend": 83332.35,
     "supertrend_dir": 1,
     "orh": 83407.57,
@@ -128,7 +128,7 @@
      },
      {
       "name": "RSI 55\u201375",
-      "ok": false
+      "ok": true
      },
      {
       "name": "ADX \u2265 20 (trending)",
@@ -147,7 +147,7 @@
       "ok": true
      }
     ],
-    "score": 4,
+    "score": 5,
     "total": 8
    },
    "put": {
@@ -192,8 +192,8 @@
   }
  },
  "errors": [],
- "updated_at": "2026-12-17T14:20:26",
+ "updated_at": "2026-12-17T14:20:57",
  "market": "OPEN",
- "note": "Handing over to a fresh run",
+ "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
 }
