@@ -97,15 +97,15 @@
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 83482.05,
+   "price": 83524.16,
    "prev_close": 83528.24,
-   "change_pct": -0.06,
-   "bar_time": "2026-12-17T15:10:23",
+   "change_pct": -0.0,
+   "bar_time": "2026-12-17T15:10:50",
    "indicators": {
-    "rsi": 47.4,
-    "adx": 12.3,
-    "ema_fast": 83520.97,
-    "ema_slow": 83519.26,
+    "rsi": 50.7,
+    "adx": 12.1,
+    "ema_fast": 83529.4,
+    "ema_slow": 83523.09,
     "supertrend": 83345.84,
     "supertrend_dir": 1,
     "orh": 83407.57,
@@ -144,10 +144,10 @@
      },
      {
       "name": "Not overextended",
-      "ok": false
+      "ok": true
      }
     ],
-    "score": 3,
+    "score": 4,
     "total": 8
    },
    "put": {
@@ -174,7 +174,7 @@
      },
      {
       "name": "15-min trend down",
-      "ok": true
+      "ok": false
      },
      {
       "name": "Strong bearish candle",
@@ -182,17 +182,17 @@
      },
      {
       "name": "Not overextended",
-      "ok": true
+      "ok": false
      }
     ],
-    "score": 2,
+    "score": 0,
     "total": 8
    },
    "open_trade": null
   }
  },
  "errors": [],
- "updated_at": "2026-12-17T15:20:25",
+ "updated_at": "2026-12-17T15:20:51",
  "market": "CLOSED",
  "note": "Session over \u2013 see you tomorrow",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
