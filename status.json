@@ -2,20 +2,20 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25766.25,
+   "price": 25762.5,
    "prev_close": 25662.55,
-   "change_pct": 0.4,
-   "bar_time": "2026-12-18T14:10:00",
+   "change_pct": 0.39,
+   "bar_time": "2026-12-18T14:15:00",
    "indicators": {
-    "rsi": 60.5,
+    "rsi": 58.7,
     "adx": 16.8,
-    "ema_fast": 25754.61,
-    "ema_slow": 25744.95,
-    "supertrend": 25713.24,
+    "ema_fast": 25756.19,
+    "ema_slow": 25746.55,
+    "supertrend": 25714.63,
     "supertrend_dir": 1,
     "orh": 25713.8,
     "orl": 25559.05,
-    "ema15": 25710.68
+    "ema15": 25715.61
    },
    "call": {
     "checks": [
@@ -45,14 +45,14 @@
      },
      {
       "name": "Strong bullish candle",
-      "ok": true
+      "ok": false
      },
      {
       "name": "Not overextended",
       "ok": true
      }
     ],
-    "score": 7,
+    "score": 6,
     "total": 8
    },
    "put": {
@@ -97,20 +97,20 @@
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 83816.37,
+   "price": 83781.18,
    "prev_close": 83527.41,
-   "change_pct": 0.35,
-   "bar_time": "2026-12-18T14:00:24",
+   "change_pct": 0.3,
+   "bar_time": "2026-12-18T14:05:23",
    "indicators": {
-    "rsi": 57.8,
-    "adx": 15.1,
-    "ema_fast": 83773.42,
-    "ema_slow": 83757.74,
+    "rsi": 53.7,
+    "adx": 14.8,
+    "ema_fast": 83770.75,
+    "ema_slow": 83757.69,
     "supertrend": 83841.2,
     "supertrend_dir": -1,
     "orh": 83694.27,
     "orl": 83203.36,
-    "ema15": 83686.48
+    "ema15": 83683.97
    },
    "call": {
     "checks": [
@@ -128,7 +128,7 @@
      },
      {
       "name": "RSI 55\u201375",
-      "ok": true
+      "ok": false
      },
      {
       "name": "ADX \u2265 20 (trending)",
@@ -147,7 +147,7 @@
       "ok": true
      }
     ],
-    "score": 5,
+    "score": 4,
     "total": 8
    },
    "put": {
@@ -192,7 +192,7 @@
   }
  },
  "errors": [],
- "updated_at": "2026-12-18T14:10:25",
+ "updated_at": "2026-12-18T14:15:25",
  "market": "OPEN",
  "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
