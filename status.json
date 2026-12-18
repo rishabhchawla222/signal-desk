@@ -2,20 +2,20 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25776.75,
+   "price": 25780.1,
    "prev_close": 25662.55,
-   "change_pct": 0.45,
-   "bar_time": "2026-12-18T14:25:00",
+   "change_pct": 0.46,
+   "bar_time": "2026-12-18T14:30:00",
    "indicators": {
-    "rsi": 63.4,
-    "adx": 17.7,
-    "ema_fast": 25762.44,
-    "ema_slow": 25751.2,
-    "supertrend": 25722.67,
+    "rsi": 64.4,
+    "adx": 18.6,
+    "ema_fast": 25765.97,
+    "ema_slow": 25753.82,
+    "supertrend": 25731.69,
     "supertrend_dir": 1,
     "orh": 25713.8,
     "orl": 25559.05,
-    "ema15": 25715.61
+    "ema15": 25721.76
    },
    "call": {
     "checks": [
@@ -45,14 +45,14 @@
      },
      {
       "name": "Strong bullish candle",
-      "ok": true
+      "ok": false
      },
      {
       "name": "Not overextended",
       "ok": false
      }
     ],
-    "score": 6,
+    "score": 5,
     "total": 8
    },
    "put": {
@@ -97,20 +97,20 @@
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 83820.29,
+   "price": 83797.59,
    "prev_close": 83527.41,
-   "change_pct": 0.35,
-   "bar_time": "2026-12-18T14:15:23",
+   "change_pct": 0.32,
+   "bar_time": "2026-12-18T14:20:23",
    "indicators": {
-    "rsi": 57.6,
-    "adx": 14.4,
-    "ema_fast": 83791.81,
-    "ema_slow": 83770.43,
+    "rsi": 54.6,
+    "adx": 13.5,
+    "ema_fast": 83788.73,
+    "ema_slow": 83770.71,
     "supertrend": 83841.2,
     "supertrend_dir": -1,
     "orh": 83694.27,
     "orl": 83203.36,
-    "ema15": 83696.95
+    "ema15": 83694.43
    },
    "call": {
     "checks": [
@@ -128,7 +128,7 @@
      },
      {
       "name": "RSI 55\u201375",
-      "ok": true
+      "ok": false
      },
      {
       "name": "ADX \u2265 20 (trending)",
@@ -147,7 +147,7 @@
       "ok": true
      }
     ],
-    "score": 5,
+    "score": 4,
     "total": 8
    },
    "put": {
@@ -192,7 +192,7 @@
   }
  },
  "errors": [],
- "updated_at": "2026-12-18T14:25:25",
+ "updated_at": "2026-12-18T14:30:25",
  "market": "OPEN",
  "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
