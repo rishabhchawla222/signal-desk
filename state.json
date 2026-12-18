@@ -1,18 +1,18 @@
 {
  "engines": {
   "NIFTY": {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "trades_today": 0,
    "last_loss_end": null,
    "open": null,
-   "last_bar": "2026-12-17T15:15:00"
+   "last_bar": "2026-12-18T11:35:00"
   },
   "SENSEX": {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "trades_today": 0,
    "last_loss_end": null,
    "open": null,
-   "last_bar": "2026-12-17T15:05:50"
+   "last_bar": "2026-12-18T11:26:05"
   }
  },
  "summary_sent": "2026-11-03"
