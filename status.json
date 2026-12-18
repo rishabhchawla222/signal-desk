@@ -2,20 +2,20 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25795.45,
+   "price": 25798.25,
    "prev_close": 25662.55,
-   "change_pct": 0.52,
-   "bar_time": "2026-12-18T15:10:00",
+   "change_pct": 0.53,
+   "bar_time": "2026-12-18T15:15:00",
    "indicators": {
-    "rsi": 65.0,
-    "adx": 20.7,
-    "ema_fast": 25778.61,
-    "ema_slow": 25767.93,
-    "supertrend": 25742.24,
+    "rsi": 65.9,
+    "adx": 21.8,
+    "ema_fast": 25782.54,
+    "ema_slow": 25770.69,
+    "supertrend": 25754.24,
     "supertrend_dir": 1,
     "orh": 25713.8,
     "orl": 25559.05,
-    "ema15": 25730.74
+    "ema15": 25737.17
    },
    "call": {
     "checks": [
@@ -45,14 +45,14 @@
      },
      {
       "name": "Strong bullish candle",
-      "ok": true
+      "ok": false
      },
      {
       "name": "Not overextended",
       "ok": false
      }
     ],
-    "score": 7,
+    "score": 6,
     "total": 8
    },
    "put": {
@@ -97,20 +97,20 @@
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 83836.93,
+   "price": 83816.21,
    "prev_close": 83527.41,
-   "change_pct": 0.37,
-   "bar_time": "2026-12-18T15:00:24",
+   "change_pct": 0.35,
+   "bar_time": "2026-12-18T15:05:24",
    "indicators": {
-    "rsi": 55.3,
-    "adx": 17.1,
-    "ema_fast": 83840.32,
-    "ema_slow": 83815.29,
+    "rsi": 52.1,
+    "adx": 15.8,
+    "ema_fast": 83831.74,
+    "ema_slow": 83813.43,
     "supertrend": 83727.71,
     "supertrend_dir": 1,
     "orh": 83694.27,
     "orl": 83203.36,
-    "ema15": 83735.17
+    "ema15": 83732.93
    },
    "call": {
     "checks": [
@@ -128,7 +128,7 @@
      },
      {
       "name": "RSI 55\u201375",
-      "ok": true
+      "ok": false
      },
      {
       "name": "ADX \u2265 20 (trending)",
@@ -147,7 +147,7 @@
       "ok": true
      }
     ],
-    "score": 6,
+    "score": 5,
     "total": 8
    },
    "put": {
@@ -192,8 +192,8 @@
   }
  },
  "errors": [],
- "updated_at": "2026-12-18T15:10:25",
- "market": "OPEN",
- "note": "",
+ "updated_at": "2026-12-18T15:15:25",
+ "market": "CLOSED",
+ "note": "Session over \u2013 see you tomorrow",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
 }
