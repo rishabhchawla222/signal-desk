@@ -2,20 +2,20 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25731.1,
+   "price": 25722.5,
    "prev_close": 25662.55,
-   "change_pct": 0.27,
-   "bar_time": "2026-12-18T12:10:00",
+   "change_pct": 0.23,
+   "bar_time": "2026-12-18T12:15:00",
    "indicators": {
-    "rsi": 54.8,
-    "adx": 32.9,
-    "ema_fast": 25733.71,
-    "ema_slow": 25720.96,
+    "rsi": 52.5,
+    "adx": 31.3,
+    "ema_fast": 25731.47,
+    "ema_slow": 25721.1,
     "supertrend": 25702.5,
     "supertrend_dir": 1,
     "orh": 25713.8,
     "orl": 25559.05,
-    "ema15": 25675.07
+    "ema15": 25679.59
    },
    "call": {
     "checks": [
@@ -83,40 +83,40 @@
      },
      {
       "name": "Strong bearish candle",
-      "ok": false
+      "ok": true
      },
      {
       "name": "Not overextended",
       "ok": false
      }
     ],
-    "score": 1,
+    "score": 2,
     "total": 8
    },
    "open_trade": null
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 83689.34,
+   "price": 83710.8,
    "prev_close": 83527.41,
-   "change_pct": 0.19,
-   "bar_time": "2026-12-18T12:00:23",
+   "change_pct": 0.22,
+   "bar_time": "2026-12-18T12:05:22",
    "indicators": {
-    "rsi": 49.4,
-    "adx": 34.5,
-    "ema_fast": 83787.98,
-    "ema_slow": 83728.8,
-    "supertrend": 83940.48,
+    "rsi": 50.8,
+    "adx": 32.5,
+    "ema_fast": 83773.09,
+    "ema_slow": 83727.44,
+    "supertrend": 83953.94,
     "supertrend_dir": -1,
     "orh": 83694.27,
     "orl": 83203.36,
-    "ema15": 83600.7
+    "ema15": 83601.02
    },
    "call": {
     "checks": [
      {
       "name": "Breakout above opening range",
-      "ok": false
+      "ok": true
      },
      {
       "name": "EMA 9 above EMA 21",
@@ -147,7 +147,7 @@
       "ok": false
      }
     ],
-    "score": 3,
+    "score": 4,
     "total": 8
    },
    "put": {
@@ -192,7 +192,7 @@
   }
  },
  "errors": [],
- "updated_at": "2026-12-18T12:10:25",
+ "updated_at": "2026-12-18T12:15:25",
  "market": "OPEN",
  "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
