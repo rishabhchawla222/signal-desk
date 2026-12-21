@@ -2,20 +2,20 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25564.15,
+   "price": 25566.6,
    "prev_close": 25809.05,
-   "change_pct": -0.95,
-   "bar_time": "2026-12-21T13:55:00",
+   "change_pct": -0.94,
+   "bar_time": "2026-12-21T14:00:00",
    "indicators": {
-    "rsi": 42.8,
-    "adx": 16.2,
-    "ema_fast": 25574.47,
-    "ema_slow": 25577.15,
+    "rsi": 44.0,
+    "adx": 17.4,
+    "ema_fast": 25572.89,
+    "ema_slow": 25576.2,
     "supertrend": 25608.46,
     "supertrend_dir": -1,
     "orh": 25759.5,
     "orl": 25581.05,
-    "ema15": 25608.15
+    "ema15": 25604.19
    },
    "call": {
     "checks": [
@@ -45,14 +45,14 @@
      },
      {
       "name": "Strong bullish candle",
-      "ok": false
+      "ok": true
      },
      {
       "name": "Not overextended",
       "ok": false
      }
     ],
-    "score": 0,
+    "score": 1,
     "total": 8
    },
    "put": {
@@ -83,34 +83,34 @@
      },
      {
       "name": "Strong bearish candle",
-      "ok": true
+      "ok": false
      },
      {
       "name": "Not overextended",
       "ok": true
      }
     ],
-    "score": 7,
+    "score": 6,
     "total": 8
    },
    "open_trade": null
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 83243.12,
+   "price": 83235.97,
    "prev_close": 83912.25,
-   "change_pct": -0.8,
-   "bar_time": "2026-12-21T13:45:23",
+   "change_pct": -0.81,
+   "bar_time": "2026-12-21T13:50:24",
    "indicators": {
-    "rsi": 48.5,
-    "adx": 16.2,
-    "ema_fast": 83247.38,
-    "ema_slow": 83245.1,
+    "rsi": 47.6,
+    "adx": 15.9,
+    "ema_fast": 83244.97,
+    "ema_slow": 83244.21,
     "supertrend": 83326.01,
     "supertrend_dir": -1,
     "orh": 83785.66,
     "orl": 83202.34,
-    "ema15": 83332.2
+    "ema15": 83332.12
    },
    "call": {
     "checks": [
@@ -192,7 +192,7 @@
   }
  },
  "errors": [],
- "updated_at": "2026-12-21T13:55:25",
+ "updated_at": "2026-12-21T14:00:25",
  "market": "OPEN",
  "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
