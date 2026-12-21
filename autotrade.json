@@ -1,7 +1,26 @@
 {
  "start_cash": 1000000.0,
- "cash": 1021985.92,
- "open": {},
+ "cash": 1017468.82,
+ "open": {
+  "NIFTY-20261221-1445-PUT": {
+   "id": "NIFTY-20261221-1445-PUT",
+   "key": "OPT:NIFTY:2026-12-22:25550:PE",
+   "option": "NIFTY 25550 PE",
+   "expiry": "2026-12-22",
+   "index": "NIFTY",
+   "side": "PUT",
+   "strike": 25550,
+   "qty": 65,
+   "lot": 65,
+   "buy_price": 69.1,
+   "buy_time": "2026-12-21T14:45:26",
+   "buy_charges": 25.6,
+   "spot_entry": 25543.25,
+   "sl": 58.1,
+   "target": 94.25,
+   "estimated": false
+  }
+ },
  "trades": [
   {
    "id": "NIFTY-20261027-1040-CALL",
@@ -713,13 +732,13 @@
   }
  ],
  "started": "2026-10-27",
- "updated": "2026-12-21T14:40:25",
+ "updated": "2026-12-21T14:45:30",
  "summary": {
   "trades": 26,
   "wins": 16,
   "net": 21985.92,
-  "cash": 1021985.92,
-  "value": 1021985.92,
+  "cash": 1017468.82,
+  "value": 1021960.32,
   "start_cash": 1000000.0
  },
  "paused": false,
