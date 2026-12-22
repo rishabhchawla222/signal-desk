@@ -2,15 +2,15 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25395.7,
+   "price": 25406.0,
    "prev_close": 25553.7,
-   "change_pct": -0.62,
-   "bar_time": "2026-12-22T11:30:00",
+   "change_pct": -0.58,
+   "bar_time": "2026-12-22T11:35:00",
    "indicators": {
-    "rsi": 30.8,
-    "adx": 12.8,
-    "ema_fast": 25414.84,
-    "ema_slow": 25433.69,
+    "rsi": 36.1,
+    "adx": 12.4,
+    "ema_fast": 25413.07,
+    "ema_slow": 25431.17,
     "supertrend": 25466.85,
     "supertrend_dir": -1,
     "orh": 25609.05,
@@ -45,14 +45,14 @@
      },
      {
       "name": "Strong bullish candle",
-      "ok": false
+      "ok": true
      },
      {
       "name": "Not overextended",
       "ok": false
      }
     ],
-    "score": 0,
+    "score": 1,
     "total": 8
    },
    "put": {
@@ -83,11 +83,11 @@
      },
      {
       "name": "Strong bearish candle",
-      "ok": true
+      "ok": false
      },
      {
       "name": "Not overextended",
-      "ok": false
+      "ok": true
      }
     ],
     "score": 6,
@@ -97,16 +97,16 @@
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 82719.06,
+   "price": 82636.43,
    "prev_close": 83165.62,
-   "change_pct": -0.54,
-   "bar_time": "2026-12-22T11:20:23",
+   "change_pct": -0.64,
+   "bar_time": "2026-12-22T11:25:23",
    "indicators": {
-    "rsi": 34.7,
-    "adx": 10.5,
-    "ema_fast": 82754.74,
-    "ema_slow": 82806.91,
-    "supertrend": 82941.97,
+    "rsi": 28.3,
+    "adx": 11.7,
+    "ema_fast": 82718.36,
+    "ema_slow": 82784.84,
+    "supertrend": 82859.18,
     "supertrend_dir": -1,
     "orh": 83372.12,
     "orl": 82835.41,
@@ -182,17 +182,17 @@
      },
      {
       "name": "Not overextended",
-      "ok": true
+      "ok": false
      }
     ],
-    "score": 6,
+    "score": 5,
     "total": 8
    },
    "open_trade": null
   }
  },
  "errors": [],
- "updated_at": "2026-12-22T11:30:25",
+ "updated_at": "2026-12-22T11:35:25",
  "market": "OPEN",
  "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
