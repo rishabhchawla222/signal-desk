@@ -2,16 +2,16 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25329.85,
+   "price": 25321.35,
    "prev_close": 25553.7,
-   "change_pct": -0.88,
-   "bar_time": "2026-12-22T12:20:00",
+   "change_pct": -0.91,
+   "bar_time": "2026-12-22T12:25:00",
    "indicators": {
-    "rsi": 21.8,
-    "adx": 22.7,
-    "ema_fast": 25361.32,
-    "ema_slow": 25389.49,
-    "supertrend": 25400.13,
+    "rsi": 20.5,
+    "adx": 24.8,
+    "ema_fast": 25353.33,
+    "ema_slow": 25383.3,
+    "supertrend": 25384.36,
     "supertrend_dir": -1,
     "orh": 25609.05,
     "orl": 25449.25,
@@ -97,20 +97,20 @@
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 82499.12,
+   "price": 82499.43,
    "prev_close": 83165.62,
    "change_pct": -0.8,
-   "bar_time": "2026-12-22T12:10:23",
+   "bar_time": "2026-12-22T12:15:24",
    "indicators": {
-    "rsi": 26.6,
-    "adx": 19.4,
-    "ema_fast": 82572.08,
-    "ema_slow": 82659.52,
-    "supertrend": 82686.2,
+    "rsi": 27.2,
+    "adx": 20.8,
+    "ema_fast": 82558.4,
+    "ema_slow": 82645.41,
+    "supertrend": 82676.89,
     "supertrend_dir": -1,
     "orh": 83372.12,
     "orl": 82835.41,
-    "ema15": 82888.07
+    "ema15": 82851.06
    },
    "call": {
     "checks": [
@@ -132,7 +132,7 @@
      },
      {
       "name": "ADX \u2265 20 (trending)",
-      "ok": false
+      "ok": true
      },
      {
       "name": "15-min trend up",
@@ -147,7 +147,7 @@
       "ok": false
      }
     ],
-    "score": 0,
+    "score": 1,
     "total": 8
    },
    "put": {
@@ -170,7 +170,7 @@
      },
      {
       "name": "ADX \u2265 20 (trending)",
-      "ok": false
+      "ok": true
      },
      {
       "name": "15-min trend down",
@@ -185,14 +185,14 @@
       "ok": false
      }
     ],
-    "score": 5,
+    "score": 6,
     "total": 8
    },
    "open_trade": null
   }
  },
  "errors": [],
- "updated_at": "2026-12-22T12:20:25",
+ "updated_at": "2026-12-22T12:25:25",
  "market": "OPEN",
  "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
