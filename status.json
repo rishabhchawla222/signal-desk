@@ -2,115 +2,20 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25366.05,
+   "price": 25371.95,
    "prev_close": 25446.15,
-   "change_pct": -0.31,
-   "bar_time": "2026-12-23T11:50:00",
+   "change_pct": -0.29,
+   "bar_time": "2026-12-23T11:55:00",
    "indicators": {
-    "rsi": 48.6,
-    "adx": 11.9,
-    "ema_fast": 25367.0,
-    "ema_slow": 25369.66,
+    "rsi": 50.0,
+    "adx": 12.3,
+    "ema_fast": 25367.99,
+    "ema_slow": 25369.87,
     "supertrend": 25429.65,
     "supertrend_dir": -1,
     "orh": 25448.05,
     "orl": 25354.9,
     "ema15": 25384.15
-   },
-   "call": {
-    "checks": [
-     {
-      "name": "Breakout above opening range",
-      "ok": false
-     },
-     {
-      "name": "EMA 9 above EMA 21",
-      "ok": false
-     },
-     {
-      "name": "Supertrend bullish",
-      "ok": false
-     },
-     {
-      "name": "RSI 55\u201375",
-      "ok": false
-     },
-     {
-      "name": "ADX \u2265 20 (trending)",
-      "ok": false
-     },
-     {
-      "name": "15-min trend up",
-      "ok": false
-     },
-     {
-      "name": "Strong bullish candle",
-      "ok": false
-     },
-     {
-      "name": "Not overextended",
-      "ok": false
-     }
-    ],
-    "score": 0,
-    "total": 8
-   },
-   "put": {
-    "checks": [
-     {
-      "name": "Breakdown below opening range",
-      "ok": false
-     },
-     {
-      "name": "EMA 9 below EMA 21",
-      "ok": true
-     },
-     {
-      "name": "Supertrend bearish",
-      "ok": true
-     },
-     {
-      "name": "RSI 25\u201345",
-      "ok": false
-     },
-     {
-      "name": "ADX \u2265 20 (trending)",
-      "ok": false
-     },
-     {
-      "name": "15-min trend down",
-      "ok": false
-     },
-     {
-      "name": "Strong bearish candle",
-      "ok": true
-     },
-     {
-      "name": "Not overextended",
-      "ok": true
-     }
-    ],
-    "score": 4,
-    "total": 8
-   },
-   "open_trade": null
-  },
-  "SENSEX": {
-   "name": "SENSEX",
-   "price": 82549.72,
-   "prev_close": 82756.25,
-   "change_pct": -0.25,
-   "bar_time": "2026-12-23T11:40:23",
-   "indicators": {
-    "rsi": 50.3,
-    "adx": 12.9,
-    "ema_fast": 82520.17,
-    "ema_slow": 82537.37,
-    "supertrend": 82777.32,
-    "supertrend_dir": -1,
-    "orh": 82795.29,
-    "orl": 82504.36,
-    "ema15": 82585.65
    },
    "call": {
     "checks": [
@@ -174,7 +79,7 @@
      },
      {
       "name": "15-min trend down",
-      "ok": true
+      "ok": false
      },
      {
       "name": "Strong bearish candle",
@@ -185,14 +90,109 @@
       "ok": false
      }
     ],
-    "score": 3,
+    "score": 2,
+    "total": 8
+   },
+   "open_trade": null
+  },
+  "SENSEX": {
+   "name": "SENSEX",
+   "price": 82532.15,
+   "prev_close": 82756.25,
+   "change_pct": -0.27,
+   "bar_time": "2026-12-23T11:45:24",
+   "indicators": {
+    "rsi": 48.9,
+    "adx": 13.6,
+    "ema_fast": 82518.29,
+    "ema_slow": 82534.68,
+    "supertrend": 82774.47,
+    "supertrend_dir": -1,
+    "orh": 82795.29,
+    "orl": 82504.36,
+    "ema15": 82580.56
+   },
+   "call": {
+    "checks": [
+     {
+      "name": "Breakout above opening range",
+      "ok": false
+     },
+     {
+      "name": "EMA 9 above EMA 21",
+      "ok": false
+     },
+     {
+      "name": "Supertrend bullish",
+      "ok": false
+     },
+     {
+      "name": "RSI 55\u201375",
+      "ok": false
+     },
+     {
+      "name": "ADX \u2265 20 (trending)",
+      "ok": false
+     },
+     {
+      "name": "15-min trend up",
+      "ok": false
+     },
+     {
+      "name": "Strong bullish candle",
+      "ok": false
+     },
+     {
+      "name": "Not overextended",
+      "ok": false
+     }
+    ],
+    "score": 0,
+    "total": 8
+   },
+   "put": {
+    "checks": [
+     {
+      "name": "Breakdown below opening range",
+      "ok": false
+     },
+     {
+      "name": "EMA 9 below EMA 21",
+      "ok": true
+     },
+     {
+      "name": "Supertrend bearish",
+      "ok": true
+     },
+     {
+      "name": "RSI 25\u201345",
+      "ok": false
+     },
+     {
+      "name": "ADX \u2265 20 (trending)",
+      "ok": false
+     },
+     {
+      "name": "15-min trend down",
+      "ok": true
+     },
+     {
+      "name": "Strong bearish candle",
+      "ok": false
+     },
+     {
+      "name": "Not overextended",
+      "ok": true
+     }
+    ],
+    "score": 4,
     "total": 8
    },
    "open_trade": null
   }
  },
  "errors": [],
- "updated_at": "2026-12-23T11:50:25",
+ "updated_at": "2026-12-23T11:55:25",
  "market": "OPEN",
  "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
