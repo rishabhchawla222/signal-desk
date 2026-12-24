@@ -2143,10 +2143,10 @@
   "entry_time": "2026-12-24T09:45:00",
   "entry": 25414.25,
   "risk": 42.83,
-  "sl": 25457.08,
+  "sl": 25414.25,
   "initial_sl": 25457.08,
   "target": 25350.01,
-  "breakeven": false,
+  "breakeven": true,
   "status": "OPEN",
   "valid_until": "2026-12-24T09:55:00",
   "chase_limit": 25401.4,
@@ -2181,7 +2181,9 @@
    "iv": 10.0,
    "delta": -0.44,
    "time": "2026-12-24T09:45:25",
-   "spot_now": 25418.7
+   "spot_now": 25418.7,
+   "now": 127.95,
+   "now_estimated": false
   },
   "late": false,
   "auto": {
