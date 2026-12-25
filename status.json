@@ -2,20 +2,20 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25263.65,
+   "price": 25263.35,
    "prev_close": 25459.95,
    "change_pct": -0.77,
    "bar_time": "2026-12-24T15:30:00",
    "indicators": {
-    "rsi": 40.0,
+    "rsi": 39.9,
     "adx": 11.6,
-    "ema_fast": 25270.83,
-    "ema_slow": 25278.87,
+    "ema_fast": 25270.78,
+    "ema_slow": 25278.86,
     "supertrend": 25313.91,
     "supertrend_dir": -1,
     "orh": 25496.1,
     "orl": 25418.4,
-    "ema15": 25306.35
+    "ema15": 25306.32
    },
    "call": {
     "checks": [
@@ -192,7 +192,7 @@
   }
  },
  "errors": [],
- "updated_at": "2026-12-25T09:45:25",
+ "updated_at": "2026-12-25T14:28:35",
  "market": "HOLIDAY",
  "note": "No trading data today \u2013 market holiday",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
