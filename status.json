@@ -2,20 +2,20 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25184.15,
+   "price": 25217.1,
    "prev_close": 25263.65,
-   "change_pct": -0.31,
-   "bar_time": "2026-12-28T09:40:00",
+   "change_pct": -0.18,
+   "bar_time": "2026-12-28T09:45:00",
    "indicators": {
-    "rsi": 30.9,
-    "adx": 21.9,
-    "ema_fast": 25216.25,
-    "ema_slow": 25245.1,
+    "rsi": 41.4,
+    "adx": 22.3,
+    "ema_fast": 25216.42,
+    "ema_slow": 25242.55,
     "supertrend": 25268.79,
     "supertrend_dir": -1,
     "orh": 25299.1,
     "orl": 25176.7,
-    "ema15": 25294.2
+    "ema15": 25286.86
    },
    "call": {
     "checks": [
@@ -45,14 +45,14 @@
      },
      {
       "name": "Strong bullish candle",
-      "ok": false
+      "ok": true
      },
      {
       "name": "Not overextended",
       "ok": false
      }
     ],
-    "score": 1,
+    "score": 2,
     "total": 8
    },
    "put": {
@@ -83,11 +83,11 @@
      },
      {
       "name": "Strong bearish candle",
-      "ok": true
+      "ok": false
      },
      {
       "name": "Not overextended",
-      "ok": false
+      "ok": true
      }
     ],
     "score": 6,
@@ -97,20 +97,20 @@
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 81960.72,
+   "price": 81905.44,
    "prev_close": 82141.19,
-   "change_pct": -0.22,
-   "bar_time": "2026-12-28T09:30:22",
+   "change_pct": -0.29,
+   "bar_time": "2026-12-28T09:35:23",
    "indicators": {
-    "rsi": 30.9,
-    "adx": 22.7,
-    "ema_fast": 82060.03,
-    "ema_slow": 82136.56,
+    "rsi": 28.8,
+    "adx": 23.5,
+    "ema_fast": 82017.55,
+    "ema_slow": 82109.58,
     "supertrend": 82374.66,
     "supertrend_dir": -1,
-    "orh": null,
-    "orl": null,
-    "ema15": 82266.57
+    "orh": 82266.33,
+    "orl": 81885.37,
+    "ema15": 82259.69
    },
    "call": {
     "checks": [
@@ -192,7 +192,7 @@
   }
  },
  "errors": [],
- "updated_at": "2026-12-28T09:40:25",
+ "updated_at": "2026-12-28T09:45:25",
  "market": "OPEN",
  "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
