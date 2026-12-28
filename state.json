@@ -1,11 +1,11 @@
 {
  "engines": {
   "NIFTY": {
-   "date": "2026-12-24",
-   "trades_today": 2,
-   "last_loss_end": "2026-12-24T11:25:00",
+   "date": "2026-12-28",
+   "trades_today": 0,
+   "last_loss_end": null,
    "open": null,
-   "last_bar": "2026-12-24T15:25:00"
+   "last_bar": "2026-12-28T09:15:00"
   },
   "SENSEX": {
    "date": "2026-12-24",
