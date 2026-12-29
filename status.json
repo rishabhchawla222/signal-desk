@@ -2,16 +2,16 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25328.9,
+   "price": 25322.8,
    "prev_close": 25351.9,
-   "change_pct": -0.09,
-   "bar_time": "2026-12-29T10:50:00",
+   "change_pct": -0.11,
+   "bar_time": "2026-12-29T10:55:00",
    "indicators": {
-    "rsi": 43.6,
-    "adx": 21.2,
-    "ema_fast": 25342.57,
-    "ema_slow": 25349.33,
-    "supertrend": 25399.62,
+    "rsi": 41.8,
+    "adx": 20.1,
+    "ema_fast": 25338.62,
+    "ema_slow": 25346.92,
+    "supertrend": 25396.95,
     "supertrend_dir": -1,
     "orh": 25398.8,
     "orl": 25293.35,
@@ -97,20 +97,20 @@
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 82398.92,
+   "price": 82443.68,
    "prev_close": 82479.22,
-   "change_pct": -0.1,
-   "bar_time": "2026-12-29T10:40:23",
+   "change_pct": -0.04,
+   "bar_time": "2026-12-29T10:45:23",
    "indicators": {
-    "rsi": 41.3,
-    "adx": 17.6,
-    "ema_fast": 82478.91,
-    "ema_slow": 82496.22,
+    "rsi": 45.7,
+    "adx": 17.9,
+    "ema_fast": 82478.27,
+    "ema_slow": 82494.76,
     "supertrend": 82362.64,
     "supertrend_dir": 1,
     "orh": 82616.31,
     "orl": 82312.26,
-    "ema15": 82440.66
+    "ema15": 82440.95
    },
    "call": {
     "checks": [
@@ -136,7 +136,7 @@
      },
      {
       "name": "15-min trend up",
-      "ok": false
+      "ok": true
      },
      {
       "name": "Strong bullish candle",
@@ -147,7 +147,7 @@
       "ok": false
      }
     ],
-    "score": 1,
+    "score": 2,
     "total": 8
    },
    "put": {
@@ -166,7 +166,7 @@
      },
      {
       "name": "RSI 25\u201345",
-      "ok": true
+      "ok": false
      },
      {
       "name": "ADX \u2265 20 (trending)",
@@ -185,14 +185,14 @@
       "ok": true
      }
     ],
-    "score": 3,
+    "score": 2,
     "total": 8
    },
    "open_trade": null
   }
  },
  "errors": [],
- "updated_at": "2026-12-29T10:50:25",
+ "updated_at": "2026-12-29T10:55:25",
  "market": "OPEN",
  "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
