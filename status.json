@@ -2,16 +2,16 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25287.45,
+   "price": 25271.45,
    "prev_close": 25351.9,
-   "change_pct": -0.25,
-   "bar_time": "2026-12-29T11:30:00",
+   "change_pct": -0.32,
+   "bar_time": "2026-12-29T11:35:00",
    "indicators": {
-    "rsi": 34.4,
-    "adx": 20.7,
-    "ema_fast": 25306.95,
-    "ema_slow": 25324.91,
-    "supertrend": 25341.28,
+    "rsi": 30.7,
+    "adx": 22.1,
+    "ema_fast": 25299.85,
+    "ema_slow": 25320.05,
+    "supertrend": 25339.02,
     "supertrend_dir": -1,
     "orh": 25398.8,
     "orl": 25293.35,
@@ -45,14 +45,14 @@
      },
      {
       "name": "Strong bullish candle",
-      "ok": true
+      "ok": false
      },
      {
       "name": "Not overextended",
       "ok": false
      }
     ],
-    "score": 2,
+    "score": 1,
     "total": 8
    },
    "put": {
@@ -83,31 +83,31 @@
      },
      {
       "name": "Strong bearish candle",
-      "ok": false
+      "ok": true
      },
      {
       "name": "Not overextended",
       "ok": false
      }
     ],
-    "score": 6,
+    "score": 7,
     "total": 8
    },
    "open_trade": null
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 82372.61,
+   "price": 82332.23,
    "prev_close": 82479.22,
-   "change_pct": -0.13,
-   "bar_time": "2026-12-29T11:20:24",
+   "change_pct": -0.18,
+   "bar_time": "2026-12-29T11:25:22",
    "indicators": {
-    "rsi": 40.2,
-    "adx": 20.5,
-    "ema_fast": 82401.37,
-    "ema_slow": 82440.78,
-    "supertrend": 82362.64,
-    "supertrend_dir": 1,
+    "rsi": 36.4,
+    "adx": 21.7,
+    "ema_fast": 82381.19,
+    "ema_slow": 82427.63,
+    "supertrend": 82497.55,
+    "supertrend_dir": -1,
     "orh": 82616.31,
     "orl": 82312.26,
     "ema15": 82429.52
@@ -124,7 +124,7 @@
      },
      {
       "name": "Supertrend bullish",
-      "ok": true
+      "ok": false
      },
      {
       "name": "RSI 55\u201375",
@@ -147,7 +147,7 @@
       "ok": false
      }
     ],
-    "score": 2,
+    "score": 1,
     "total": 8
    },
    "put": {
@@ -162,7 +162,7 @@
      },
      {
       "name": "Supertrend bearish",
-      "ok": false
+      "ok": true
      },
      {
       "name": "RSI 25\u201345",
@@ -182,7 +182,7 @@
      },
      {
       "name": "Not overextended",
-      "ok": true
+      "ok": false
      }
     ],
     "score": 5,
@@ -192,7 +192,7 @@
   }
  },
  "errors": [],
- "updated_at": "2026-12-29T11:30:25",
+ "updated_at": "2026-12-29T11:35:25",
  "market": "OPEN",
  "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
