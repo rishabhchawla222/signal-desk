@@ -2,20 +2,20 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25169.5,
+   "price": 25175.7,
    "prev_close": 25351.9,
-   "change_pct": -0.72,
-   "bar_time": "2026-12-29T14:25:00",
+   "change_pct": -0.7,
+   "bar_time": "2026-12-29T14:30:00",
    "indicators": {
-    "rsi": 34.1,
-    "adx": 36.1,
-    "ema_fast": 25196.64,
-    "ema_slow": 25207.72,
+    "rsi": 36.8,
+    "adx": 35.6,
+    "ema_fast": 25192.45,
+    "ema_slow": 25204.81,
     "supertrend": 25238.83,
     "supertrend_dir": -1,
     "orh": 25398.8,
     "orl": 25293.35,
-    "ema15": 25251.73
+    "ema15": 25244.49
    },
    "call": {
     "checks": [
@@ -83,14 +83,14 @@
      },
      {
       "name": "Strong bearish candle",
-      "ok": true
+      "ok": false
      },
      {
       "name": "Not overextended",
       "ok": false
      }
     ],
-    "score": 7,
+    "score": 6,
     "total": 8
    },
    "open_trade": {
@@ -148,20 +148,20 @@
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 82043.91,
+   "price": 81996.14,
    "prev_close": 82479.22,
-   "change_pct": -0.53,
-   "bar_time": "2026-12-29T14:15:25",
+   "change_pct": -0.59,
+   "bar_time": "2026-12-29T14:20:20",
    "indicators": {
-    "rsi": 47.8,
-    "adx": 35.8,
-    "ema_fast": 82038.09,
-    "ema_slow": 82042.84,
+    "rsi": 43.1,
+    "adx": 35.2,
+    "ema_fast": 82022.19,
+    "ema_slow": 82034.71,
     "supertrend": 82119.73,
     "supertrend_dir": -1,
     "orh": 82616.31,
     "orl": 82312.26,
-    "ema15": 82161.4
+    "ema15": 82156.93
    },
    "call": {
     "checks": [
@@ -195,10 +195,10 @@
      },
      {
       "name": "Not overextended",
-      "ok": true
+      "ok": false
      }
     ],
-    "score": 2,
+    "score": 1,
     "total": 8
    },
    "put": {
@@ -217,7 +217,7 @@
      },
      {
       "name": "RSI 25\u201345",
-      "ok": false
+      "ok": true
      },
      {
       "name": "ADX \u2265 20 (trending)",
@@ -233,17 +233,17 @@
      },
      {
       "name": "Not overextended",
-      "ok": false
+      "ok": true
      }
     ],
-    "score": 5,
+    "score": 7,
     "total": 8
    },
    "open_trade": null
   }
  },
  "errors": [],
- "updated_at": "2026-12-29T14:25:26",
+ "updated_at": "2026-12-29T14:30:25",
  "market": "OPEN",
  "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
