@@ -2,15 +2,15 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25107.8,
+   "price": 25097.35,
    "prev_close": 25223.3,
-   "change_pct": -0.46,
-   "bar_time": "2026-12-30T14:15:00",
+   "change_pct": -0.5,
+   "bar_time": "2026-12-30T14:20:00",
    "indicators": {
-    "rsi": 41.3,
-    "adx": 51.3,
-    "ema_fast": 25089.76,
-    "ema_slow": 25119.07,
+    "rsi": 38.8,
+    "adx": 48.4,
+    "ema_fast": 25091.28,
+    "ema_slow": 25117.1,
     "supertrend": 25142.75,
     "supertrend_dir": -1,
     "orh": 25468.4,
@@ -83,29 +83,78 @@
      },
      {
       "name": "Strong bearish candle",
-      "ok": false
+      "ok": true
      },
      {
       "name": "Not overextended",
       "ok": true
      }
     ],
-    "score": 7,
+    "score": 8,
     "total": 8
    },
-   "open_trade": null
+   "open_trade": {
+    "id": "NIFTY-20261230-1420-PUT",
+    "index": "NIFTY",
+    "side": "PUT",
+    "option": "NIFTY 25100 PE",
+    "strike": 25100,
+    "entry_time": "2026-12-30T14:20:00",
+    "entry": 25097.35,
+    "risk": 40.21,
+    "sl": 25137.56,
+    "initial_sl": 25137.56,
+    "target": 25037.04,
+    "breakeven": false,
+    "status": "OPEN",
+    "valid_until": "2026-12-30T14:30:00",
+    "chase_limit": 25085.29,
+    "reasons": [
+     "Breakdown below opening range",
+     "EMA 9 below EMA 21",
+     "Supertrend bearish",
+     "RSI 25\u201345",
+     "ADX \u2265 20 (trending)",
+     "15-min trend down",
+     "Strong bearish candle",
+     "Not overextended"
+    ],
+    "indicators": {
+     "rsi": 38.8,
+     "adx": 48.4,
+     "ema_fast": 25091.28,
+     "ema_slow": 25117.1,
+     "supertrend": 25142.75
+    },
+    "premium": {
+     "source": "NSE live",
+     "estimated": false,
+     "expiry": "2027-01-05",
+     "price": 141.4,
+     "ltp": 141.65,
+     "bid": 141.2,
+     "ask": 141.6,
+     "buy_upto": 145.85,
+     "sl": 124.2,
+     "target": 172.7,
+     "iv": 12.0,
+     "delta": -0.47,
+     "time": "2026-12-30T14:20:25",
+     "spot_now": 25099.4
+    }
+   }
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 81667.35,
+   "price": 81635.44,
    "prev_close": 81906.22,
-   "change_pct": -0.29,
-   "bar_time": "2026-12-30T14:05:24",
+   "change_pct": -0.33,
+   "bar_time": "2026-12-30T14:10:25",
    "indicators": {
-    "rsi": 29.7,
-    "adx": 54.9,
-    "ema_fast": 81670.97,
-    "ema_slow": 81794.52,
+    "rsi": 28.2,
+    "adx": 51.9,
+    "ema_fast": 81658.13,
+    "ema_slow": 81777.09,
     "supertrend": 81811.1,
     "supertrend_dir": -1,
     "orh": 82849.13,
@@ -192,7 +241,7 @@
   }
  },
  "errors": [],
- "updated_at": "2026-12-30T14:15:25",
+ "updated_at": "2026-12-30T14:20:27",
  "market": "OPEN",
  "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
