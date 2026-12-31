@@ -1,7 +1,26 @@
 {
  "start_cash": 1000000.0,
- "cash": 1023268.98,
- "open": {},
+ "cash": 1014310.41,
+ "open": {
+  "NIFTY-20261231-1415-CALL": {
+   "id": "NIFTY-20261231-1415-CALL",
+   "key": "OPT:NIFTY:2027-01-05:25200:CE",
+   "option": "NIFTY 25200 CE",
+   "expiry": "2027-01-05",
+   "index": "NIFTY",
+   "side": "CALL",
+   "strike": 25200,
+   "qty": 65,
+   "lot": 65,
+   "buy_price": 137.4,
+   "buy_time": "2026-12-31T14:15:26",
+   "buy_charges": 27.57,
+   "spot_entry": 25175.5,
+   "sl": 122.8,
+   "target": 170.8,
+   "estimated": false
+  }
+ },
  "trades": [
   {
    "id": "NIFTY-20261027-1040-CALL",
@@ -902,13 +921,13 @@
   }
  ],
  "started": "2026-10-27",
- "updated": "2026-12-31T14:10:25",
+ "updated": "2026-12-31T14:15:26",
  "summary": {
   "trades": 33,
   "wins": 19,
   "net": 23268.98,
-  "cash": 1023268.98,
-  "value": 1023268.98,
+  "cash": 1014310.41,
+  "value": 1023241.41,
   "start_cash": 1000000.0
  },
  "paused": false,
