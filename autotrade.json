@@ -1,26 +1,7 @@
 {
  "start_cash": 1000000.0,
- "cash": 1014310.41,
- "open": {
-  "NIFTY-20261231-1415-CALL": {
-   "id": "NIFTY-20261231-1415-CALL",
-   "key": "OPT:NIFTY:2027-01-05:25200:CE",
-   "option": "NIFTY 25200 CE",
-   "expiry": "2027-01-05",
-   "index": "NIFTY",
-   "side": "CALL",
-   "strike": 25200,
-   "qty": 65,
-   "lot": 65,
-   "buy_price": 137.4,
-   "buy_time": "2026-12-31T14:15:26",
-   "buy_charges": 27.57,
-   "spot_entry": 25175.5,
-   "sl": 122.8,
-   "target": 170.8,
-   "estimated": false
-  }
- },
+ "cash": 1025224.83,
+ "open": {},
  "trades": [
   {
    "id": "NIFTY-20261027-1040-CALL",
@@ -910,6 +891,33 @@
    "outcome": "TARGET",
    "price_source": "live bid",
    "manual": false
+  },
+  {
+   "id": "NIFTY-20261231-1415-CALL",
+   "key": "OPT:NIFTY:2027-01-05:25200:CE",
+   "option": "NIFTY 25200 CE",
+   "expiry": "2027-01-05",
+   "index": "NIFTY",
+   "side": "CALL",
+   "strike": 25200,
+   "qty": 65,
+   "lot": 65,
+   "buy_price": 137.4,
+   "buy_time": "2026-12-31T14:15:26",
+   "buy_charges": 27.57,
+   "spot_entry": 25175.5,
+   "sl": 122.8,
+   "target": 170.8,
+   "estimated": false,
+   "sell_price": 168.6,
+   "sell_time": "2026-12-31T15:10:26",
+   "sell_charges": 44.58,
+   "gross": 2028.0,
+   "net": 1955.85,
+   "reason": "Target hit",
+   "outcome": "TARGET",
+   "price_source": "live bid",
+   "manual": false
   }
  ],
  "skipped": [
@@ -921,13 +929,13 @@
   }
  ],
  "started": "2026-10-27",
- "updated": "2026-12-31T15:05:25",
+ "updated": "2026-12-31T15:10:26",
  "summary": {
-  "trades": 33,
-  "wins": 19,
-  "net": 23268.98,
-  "cash": 1014310.41,
-  "value": 1023241.41,
+  "trades": 34,
+  "wins": 20,
+  "net": 25224.83,
+  "cash": 1025224.83,
+  "value": 1025224.83,
   "start_cash": 1000000.0
  },
  "paused": false,
