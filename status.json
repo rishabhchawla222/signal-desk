@@ -2,16 +2,16 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25278.4,
+   "price": 25285.55,
    "prev_close": 25258.85,
-   "change_pct": 0.08,
-   "bar_time": "2027-01-01T11:05:00",
+   "change_pct": 0.11,
+   "bar_time": "2027-01-01T11:10:00",
    "indicators": {
-    "rsi": 58.4,
-    "adx": 26.9,
-    "ema_fast": 25272.74,
-    "ema_slow": 25254.37,
-    "supertrend": 25198.64,
+    "rsi": 59.8,
+    "adx": 26.7,
+    "ema_fast": 25275.3,
+    "ema_slow": 25257.2,
+    "supertrend": 25201.39,
     "supertrend_dir": 1,
     "orh": 25218.05,
     "orl": 25139.2,
@@ -45,14 +45,14 @@
      },
      {
       "name": "Strong bullish candle",
-      "ok": false
+      "ok": true
      },
      {
       "name": "Not overextended",
       "ok": true
      }
     ],
-    "score": 7,
+    "score": 8,
     "total": 8
    },
    "put": {
@@ -83,14 +83,14 @@
      },
      {
       "name": "Strong bearish candle",
-      "ok": true
+      "ok": false
      },
      {
       "name": "Not overextended",
       "ok": false
      }
     ],
-    "score": 2,
+    "score": 1,
     "total": 8
    },
    "open_trade": {
@@ -146,20 +146,20 @@
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 82255.96,
+   "price": 82172.45,
    "prev_close": 82115.31,
-   "change_pct": 0.17,
-   "bar_time": "2027-01-01T10:55:24",
+   "change_pct": 0.07,
+   "bar_time": "2027-01-01T11:00:24",
    "indicators": {
-    "rsi": 64.2,
-    "adx": 29.1,
-    "ema_fast": 82219.43,
-    "ema_slow": 82141.11,
-    "supertrend": 81986.04,
+    "rsi": 55.7,
+    "adx": 27.6,
+    "ema_fast": 82198.36,
+    "ema_slow": 82137.93,
+    "supertrend": 81967.57,
     "supertrend_dir": 1,
     "orh": 82013.12,
     "orl": 81784.74,
-    "ema15": 81979.93
+    "ema15": 81998.26
    },
    "call": {
     "checks": [
@@ -241,7 +241,7 @@
   }
  },
  "errors": [],
- "updated_at": "2027-01-01T11:05:25",
+ "updated_at": "2027-01-01T11:10:25",
  "market": "OPEN",
  "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
