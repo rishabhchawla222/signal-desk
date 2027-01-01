@@ -4,66 +4,15 @@
    "date": "2027-01-01",
    "trades_today": 1,
    "last_loss_end": null,
-   "open": {
-    "id": "NIFTY-20270101-1100-CALL",
-    "index": "NIFTY",
-    "side": "CALL",
-    "option": "NIFTY 25300 CE",
-    "strike": 25300,
-    "entry_time": "2027-01-01T11:00:00",
-    "entry": 25287.8,
-    "risk": 45.18,
-    "sl": 25287.8,
-    "initial_sl": 25242.62,
-    "target": 25355.57,
-    "breakeven": true,
-    "status": "OPEN",
-    "valid_until": "2027-01-01T11:10:00",
-    "chase_limit": 25301.35,
-    "reasons": [
-     "Breakout above opening range",
-     "EMA 9 above EMA 21",
-     "Supertrend bullish",
-     "RSI 55\u201375",
-     "ADX \u2265 20 (trending)",
-     "15-min trend up",
-     "Strong bullish candle",
-     "Not overextended"
-    ],
-    "indicators": {
-     "rsi": 61.1,
-     "adx": 27.2,
-     "ema_fast": 25271.32,
-     "ema_slow": 25251.97,
-     "supertrend": 25198.64
-    },
-    "premium": {
-     "source": "NSE live",
-     "estimated": false,
-     "expiry": "2027-01-05",
-     "price": 123.7,
-     "ltp": 123.55,
-     "bid": 123.55,
-     "ask": 123.85,
-     "buy_upto": 127.55,
-     "sl": 100.55,
-     "target": 160.0,
-     "iv": 11.0,
-     "delta": 0.51,
-     "time": "2027-01-01T11:00:25",
-     "spot_now": 25290.55,
-     "now": 139.25,
-     "now_estimated": false
-    }
-   },
-   "last_bar": "2027-01-01T13:25:00"
+   "open": null,
+   "last_bar": "2027-01-01T13:30:00"
   },
   "SENSEX": {
    "date": "2027-01-01",
    "trades_today": 0,
    "last_loss_end": null,
    "open": null,
-   "last_bar": "2027-01-01T13:15:23"
+   "last_bar": "2027-01-01T13:20:27"
   }
  },
  "summary_sent": "2026-11-03"
