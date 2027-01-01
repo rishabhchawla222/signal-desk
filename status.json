@@ -2,20 +2,20 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25265.9,
+   "price": 25285.95,
    "prev_close": 25258.85,
-   "change_pct": 0.03,
-   "bar_time": "2027-01-01T14:40:00",
+   "change_pct": 0.11,
+   "bar_time": "2027-01-01T14:45:00",
    "indicators": {
-    "rsi": 44.8,
-    "adx": 19.8,
-    "ema_fast": 25269.25,
-    "ema_slow": 25276.5,
+    "rsi": 52.8,
+    "adx": 18.7,
+    "ema_fast": 25272.59,
+    "ema_slow": 25277.36,
     "supertrend": 25306.76,
     "supertrend_dir": -1,
     "orh": 25218.05,
     "orl": 25139.2,
-    "ema15": 25269.01
+    "ema15": 25270.62
    },
    "call": {
     "checks": [
@@ -41,18 +41,18 @@
      },
      {
       "name": "15-min trend up",
-      "ok": false
+      "ok": true
      },
      {
       "name": "Strong bullish candle",
-      "ok": false
+      "ok": true
      },
      {
       "name": "Not overextended",
-      "ok": false
+      "ok": true
      }
     ],
-    "score": 1,
+    "score": 4,
     "total": 8
    },
    "put": {
@@ -71,7 +71,7 @@
      },
      {
       "name": "RSI 25\u201345",
-      "ok": true
+      "ok": false
      },
      {
       "name": "ADX \u2265 20 (trending)",
@@ -83,34 +83,34 @@
      },
      {
       "name": "Strong bearish candle",
-      "ok": true
+      "ok": false
      },
      {
       "name": "Not overextended",
-      "ok": true
+      "ok": false
      }
     ],
-    "score": 5,
+    "score": 2,
     "total": 8
    },
    "open_trade": null
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 82122.62,
+   "price": 82150.56,
    "prev_close": 82115.31,
-   "change_pct": 0.01,
-   "bar_time": "2027-01-01T14:30:23",
+   "change_pct": 0.04,
+   "bar_time": "2027-01-01T14:35:22",
    "indicators": {
-    "rsi": 44.4,
-    "adx": 19.7,
-    "ema_fast": 82119.75,
-    "ema_slow": 82161.23,
+    "rsi": 47.5,
+    "adx": 17.7,
+    "ema_fast": 82130.71,
+    "ema_slow": 82162.74,
     "supertrend": 82222.47,
     "supertrend_dir": -1,
     "orh": 82013.12,
     "orl": 81784.74,
-    "ema15": 82154.77
+    "ema15": 82157.62
    },
    "call": {
     "checks": [
@@ -166,7 +166,7 @@
      },
      {
       "name": "RSI 25\u201345",
-      "ok": true
+      "ok": false
      },
      {
       "name": "ADX \u2265 20 (trending)",
@@ -185,14 +185,14 @@
       "ok": true
      }
     ],
-    "score": 5,
+    "score": 4,
     "total": 8
    },
    "open_trade": null
   }
  },
  "errors": [],
- "updated_at": "2027-01-01T14:40:25",
+ "updated_at": "2027-01-01T14:45:25",
  "market": "OPEN",
  "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
