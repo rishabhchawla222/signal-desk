@@ -2,20 +2,20 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25260.6,
+   "price": 25287.8,
    "prev_close": 25258.85,
-   "change_pct": 0.01,
-   "bar_time": "2027-01-01T10:55:00",
+   "change_pct": 0.11,
+   "bar_time": "2027-01-01T11:00:00",
    "indicators": {
-    "rsi": 55.5,
-    "adx": 27.4,
-    "ema_fast": 25267.2,
-    "ema_slow": 25248.38,
+    "rsi": 61.1,
+    "adx": 27.2,
+    "ema_fast": 25271.32,
+    "ema_slow": 25251.97,
     "supertrend": 25198.64,
     "supertrend_dir": 1,
     "orh": 25218.05,
     "orl": 25139.2,
-    "ema15": 25202.62
+    "ema15": 25210.73
    },
    "call": {
     "checks": [
@@ -45,14 +45,14 @@
      },
      {
       "name": "Strong bullish candle",
-      "ok": false
+      "ok": true
      },
      {
       "name": "Not overextended",
       "ok": true
      }
     ],
-    "score": 7,
+    "score": 8,
     "total": 8
    },
    "put": {
@@ -83,34 +83,83 @@
      },
      {
       "name": "Strong bearish candle",
-      "ok": true
+      "ok": false
      },
      {
       "name": "Not overextended",
       "ok": false
      }
     ],
-    "score": 2,
+    "score": 1,
     "total": 8
    },
-   "open_trade": null
+   "open_trade": {
+    "id": "NIFTY-20270101-1100-CALL",
+    "index": "NIFTY",
+    "side": "CALL",
+    "option": "NIFTY 25300 CE",
+    "strike": 25300,
+    "entry_time": "2027-01-01T11:00:00",
+    "entry": 25287.8,
+    "risk": 45.18,
+    "sl": 25242.62,
+    "initial_sl": 25242.62,
+    "target": 25355.57,
+    "breakeven": false,
+    "status": "OPEN",
+    "valid_until": "2027-01-01T11:10:00",
+    "chase_limit": 25301.35,
+    "reasons": [
+     "Breakout above opening range",
+     "EMA 9 above EMA 21",
+     "Supertrend bullish",
+     "RSI 55\u201375",
+     "ADX \u2265 20 (trending)",
+     "15-min trend up",
+     "Strong bullish candle",
+     "Not overextended"
+    ],
+    "indicators": {
+     "rsi": 61.1,
+     "adx": 27.2,
+     "ema_fast": 25271.32,
+     "ema_slow": 25251.97,
+     "supertrend": 25198.64
+    },
+    "premium": {
+     "source": "NSE live",
+     "estimated": false,
+     "expiry": "2027-01-05",
+     "price": 123.7,
+     "ltp": 123.55,
+     "bid": 123.55,
+     "ask": 123.85,
+     "buy_upto": 127.55,
+     "sl": 100.55,
+     "target": 160.0,
+     "iv": 11.0,
+     "delta": 0.51,
+     "time": "2027-01-01T11:00:25",
+     "spot_now": 25290.55
+    }
+   }
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 82244.02,
+   "price": 82250.23,
    "prev_close": 82115.31,
    "change_pct": 0.16,
-   "bar_time": "2027-01-01T10:45:23",
+   "bar_time": "2027-01-01T10:50:25",
    "indicators": {
-    "rsi": 63.2,
-    "adx": 28.5,
-    "ema_fast": 82194.38,
-    "ema_slow": 82115.02,
-    "supertrend": 81946.63,
+    "rsi": 63.7,
+    "adx": 28.3,
+    "ema_fast": 82208.07,
+    "ema_slow": 82128.61,
+    "supertrend": 81965.88,
     "supertrend_dir": 1,
     "orh": 82013.12,
     "orl": 81784.74,
-    "ema15": 81978.43
+    "ema15": 81979.93
    },
    "call": {
     "checks": [
@@ -192,7 +241,7 @@
   }
  },
  "errors": [],
- "updated_at": "2027-01-01T10:55:25",
+ "updated_at": "2027-01-01T11:00:27",
  "market": "OPEN",
  "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
