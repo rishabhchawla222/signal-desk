@@ -2,20 +2,20 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25247.6,
+   "price": 25242.75,
    "prev_close": 25258.85,
-   "change_pct": -0.04,
-   "bar_time": "2027-01-01T09:55:00",
+   "change_pct": -0.06,
+   "bar_time": "2027-01-01T10:00:00",
    "indicators": {
-    "rsi": 60.7,
-    "adx": 25.2,
-    "ema_fast": 25216.01,
-    "ema_slow": 25207.29,
+    "rsi": 59.4,
+    "adx": 24.0,
+    "ema_fast": 25221.36,
+    "ema_slow": 25210.52,
     "supertrend": 25279.22,
     "supertrend_dir": -1,
     "orh": 25218.05,
     "orl": 25139.2,
-    "ema15": 25173.32
+    "ema15": 25179.93
    },
    "call": {
     "checks": [
@@ -45,11 +45,11 @@
      },
      {
       "name": "Strong bullish candle",
-      "ok": true
+      "ok": false
      },
      {
       "name": "Not overextended",
-      "ok": false
+      "ok": true
      }
     ],
     "score": 6,
@@ -97,20 +97,20 @@
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 81966.25,
+   "price": 81902.12,
    "prev_close": 82115.31,
-   "change_pct": -0.18,
-   "bar_time": "2027-01-01T09:45:24",
+   "change_pct": -0.26,
+   "bar_time": "2027-01-01T09:50:24",
    "indicators": {
-    "rsi": 51.7,
-    "adx": 25.8,
-    "ema_fast": 81977.47,
-    "ema_slow": 81963.31,
+    "rsi": 47.0,
+    "adx": 25.0,
+    "ema_fast": 81952.01,
+    "ema_slow": 81952.38,
     "supertrend": 81826.19,
     "supertrend_dir": 1,
     "orh": 82013.12,
     "orl": 81784.74,
-    "ema15": 81883.65
+    "ema15": 81877.47
    },
    "call": {
     "checks": [
@@ -120,7 +120,7 @@
      },
      {
       "name": "EMA 9 above EMA 21",
-      "ok": true
+      "ok": false
      },
      {
       "name": "Supertrend bullish",
@@ -144,10 +144,10 @@
      },
      {
       "name": "Not overextended",
-      "ok": true
+      "ok": false
      }
     ],
-    "score": 5,
+    "score": 3,
     "total": 8
    },
    "put": {
@@ -158,7 +158,7 @@
      },
      {
       "name": "EMA 9 below EMA 21",
-      "ok": false
+      "ok": true
      },
      {
       "name": "Supertrend bearish",
@@ -182,17 +182,17 @@
      },
      {
       "name": "Not overextended",
-      "ok": false
+      "ok": true
      }
     ],
-    "score": 1,
+    "score": 3,
     "total": 8
    },
    "open_trade": null
   }
  },
  "errors": [],
- "updated_at": "2027-01-01T09:55:25",
+ "updated_at": "2027-01-01T10:00:25",
  "market": "OPEN",
  "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
