@@ -56,14 +56,14 @@
      "now_estimated": false
     }
    },
-   "last_bar": "2027-01-01T13:05:00"
+   "last_bar": "2027-01-01T13:10:00"
   },
   "SENSEX": {
    "date": "2027-01-01",
    "trades_today": 0,
    "last_loss_end": null,
    "open": null,
-   "last_bar": "2027-01-01T12:55:23"
+   "last_bar": "2027-01-01T13:00:24"
   }
  },
  "summary_sent": "2026-11-03"
