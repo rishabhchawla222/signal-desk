@@ -2575,10 +2575,10 @@
   "entry_time": "2027-01-01T11:00:00",
   "entry": 25287.8,
   "risk": 45.18,
-  "sl": 25242.62,
+  "sl": 25287.8,
   "initial_sl": 25242.62,
   "target": 25355.57,
-  "breakeven": false,
+  "breakeven": true,
   "status": "OPEN",
   "valid_until": "2027-01-01T11:10:00",
   "chase_limit": 25301.35,
@@ -2613,7 +2613,9 @@
    "iv": 11.0,
    "delta": 0.51,
    "time": "2027-01-01T11:00:25",
-   "spot_now": 25290.55
+   "spot_now": 25290.55,
+   "now": 139.25,
+   "now_estimated": false
   },
   "late": false,
   "auto": {
