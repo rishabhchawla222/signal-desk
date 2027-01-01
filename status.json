@@ -2,16 +2,16 @@
  "indices": {
   "NIFTY": {
    "name": "NIFTY",
-   "price": 25270.0,
+   "price": 25233.1,
    "prev_close": 25258.85,
-   "change_pct": 0.04,
-   "bar_time": "2027-01-01T13:45:00",
+   "change_pct": -0.1,
+   "bar_time": "2027-01-01T13:50:00",
    "indicators": {
-    "rsi": 39.4,
-    "adx": 23.2,
-    "ema_fast": 25299.07,
-    "ema_slow": 25301.48,
-    "supertrend": 25338.78,
+    "rsi": 30.8,
+    "adx": 24.2,
+    "ema_fast": 25285.88,
+    "ema_slow": 25295.26,
+    "supertrend": 25323.26,
     "supertrend_dir": -1,
     "orh": 25218.05,
     "orl": 25139.2,
@@ -97,17 +97,17 @@
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 82326.1,
+   "price": 82186.89,
    "prev_close": 82115.31,
-   "change_pct": 0.26,
-   "bar_time": "2027-01-01T13:35:24",
+   "change_pct": 0.09,
+   "bar_time": "2027-01-01T13:40:23",
    "indicators": {
-    "rsi": 57.9,
-    "adx": 17.5,
-    "ema_fast": 82310.77,
-    "ema_slow": 82290.17,
-    "supertrend": 82191.67,
-    "supertrend_dir": 1,
+    "rsi": 42.1,
+    "adx": 16.7,
+    "ema_fast": 82259.7,
+    "ema_slow": 82267.19,
+    "supertrend": 82363.23,
+    "supertrend_dir": -1,
     "orh": 82013.12,
     "orl": 81784.74,
     "ema15": 82178.48
@@ -120,15 +120,15 @@
      },
      {
       "name": "EMA 9 above EMA 21",
-      "ok": true
+      "ok": false
      },
      {
       "name": "Supertrend bullish",
-      "ok": true
+      "ok": false
      },
      {
       "name": "RSI 55\u201375",
-      "ok": true
+      "ok": false
      },
      {
       "name": "ADX \u2265 20 (trending)",
@@ -144,10 +144,10 @@
      },
      {
       "name": "Not overextended",
-      "ok": true
+      "ok": false
      }
     ],
-    "score": 6,
+    "score": 2,
     "total": 8
    },
    "put": {
@@ -158,15 +158,15 @@
      },
      {
       "name": "EMA 9 below EMA 21",
-      "ok": false
+      "ok": true
      },
      {
       "name": "Supertrend bearish",
-      "ok": false
+      "ok": true
      },
      {
       "name": "RSI 25\u201345",
-      "ok": false
+      "ok": true
      },
      {
       "name": "ADX \u2265 20 (trending)",
@@ -185,14 +185,14 @@
       "ok": false
      }
     ],
-    "score": 0,
+    "score": 3,
     "total": 8
    },
    "open_trade": null
   }
  },
  "errors": [],
- "updated_at": "2027-01-01T13:45:25",
+ "updated_at": "2027-01-01T13:50:25",
  "market": "OPEN",
  "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
