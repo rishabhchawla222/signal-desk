@@ -97,15 +97,15 @@
   },
   "SENSEX": {
    "name": "SENSEX",
-   "price": 82098.28,
+   "price": 82090.34,
    "prev_close": 82115.31,
-   "change_pct": -0.02,
-   "bar_time": "2027-01-01T14:10:23",
+   "change_pct": -0.03,
+   "bar_time": "2027-01-01T14:10:48",
    "indicators": {
-    "rsi": 41.1,
+    "rsi": 40.6,
     "adx": 21.1,
-    "ema_fast": 82122.21,
-    "ema_slow": 82181.31,
+    "ema_fast": 82120.63,
+    "ema_slow": 82180.59,
     "supertrend": 82222.47,
     "supertrend_dir": -1,
     "orh": 82013.12,
@@ -192,8 +192,8 @@
   }
  },
  "errors": [],
- "updated_at": "2027-01-01T14:20:26",
+ "updated_at": "2027-01-01T14:20:51",
  "market": "OPEN",
- "note": "Handing over to a fresh run",
+ "note": "",
  "data_source": "Yahoo Finance 5-min candles (free; can lag 1\u20133 min)"
 }
